@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-11-27",
-  "builtAt": "2026-11-27T21:14:19.544Z",
-  "lastAttemptedAt": "2026-11-27T21:14:18.932Z",
+  "digestId": "2026-11-28",
+  "builtAt": "2026-11-28T19:59:15.266Z",
+  "lastAttemptedAt": "2026-11-28T19:59:14.337Z",
   "isStale": false,
   "counts": {
     "rawItems": 102,
-    "dedupedItems": 101,
+    "dedupedItems": 100,
     "digestItems": 15
   },
   "topicCounts": {
@@ -25,7 +25,7 @@
       "topic": "security",
       "publishedAt": "2026-11-27T12:02:49Z",
       "summary": "This essay originally appeared in The Guardian . It's an expanded version of the one I posted as \" We Get the Infrastructure We Pay For .\" It's been a bad week for our computerized infrastructure. We've seen outages at Microsoft , the FAA , a handful of banks , United Airlines , an unnamed classified NSA network , and Apple . People should be forgiven for...",
-      "score": 2.65,
+      "score": 2.4,
       "tags": [
         "security",
         "feed"
@@ -47,14 +47,14 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "title": "Tracking Incidents of Hacking Using AI Tools",
-      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-11-25T12:08:12Z",
-      "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
-      "score": 2.4,
+      "publishedAt": "2026-11-27T22:02:20Z",
+      "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven't covered. Blog moderation policy.",
+      "score": 2.35,
       "tags": [
         "security",
         "feed"
@@ -76,13 +76,13 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
-      "title": "We Get the Infrastructure We Pay For",
-      "url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "title": "Tracking Incidents of Hacking Using AI Tools",
+      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-11-24T12:06:54Z",
-      "summary": "This essay originally appeared as part of a round table in The Free Press entitled \"Is America's Infrastructure Under Attack?\" Microsoft, the FAA, banks, United Airlines, the NSA-it's been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they're not the result of cyberattacks. They're not even...",
+      "publishedAt": "2026-11-25T12:08:12Z",
+      "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
       "score": 2.3,
       "tags": [
         "security",
@@ -90,13 +90,13 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing",
-      "title": "Hackers reportedly breach US air force's flagship cloud computing platform",
-      "url": "https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "AI labs sitting on 'bombshell' revelations that could cause global chaos, experts believe",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 27 Nov 2026 14:50:15 GMT",
-      "summary": "Intrusion into Cloud One platform could jeopardize security of sensitive tactical, personnel and logistics data Hackers are reported to have breached the US air force's flagship cloud computing platform, a break-in that comes days after reports that a CIA database was accessed. Reuters reported on Friday that the intrusion into the USAF's Cloud One...",
+      "publishedAt": "Sat, 28 Nov 2026 18:37:22 GMT",
+      "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on \"bombshell\" revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe. Scott Aaronson, a pre-eminent theoretical computer scientist, told...",
       "score": 2.35,
       "tags": [
         "tech",
@@ -105,14 +105,14 @@
       ]
     },
     {
-      "id": "hacker news:https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "id": "hacker news:https://cs.stanford.edu/~knuth/moratorium.html",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Fri, 27 Nov 2026 15:40:31 +0000",
+      "publishedAt": "Sat, 28 Nov 2026 17:53:02 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.1,
+      "score": 2.3000000000000003,
       "tags": [
         "tech",
         "community",
@@ -121,13 +121,29 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "id": "hacker news:https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Sat, 28 Nov 2026 11:57:04 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=rss&amp;at_campaign=rss",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Thu, 26 Nov 2026 23:08:12 GMT",
-      "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+      "publishedAt": "Sat, 28 Nov 2026 01:30:50 GMT",
+      "summary": "With an official PC version potentially still months away, fans are getting impatient.",
       "score": 2.0500000000000003,
       "tags": [
         "tech",
@@ -135,34 +151,18 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
-      "title": "Meta whistleblower calls on Burnham to go further with ban on NDAs",
-      "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+      "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 27 Nov 2026 12:30:08 GMT",
-      "summary": "Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell's 1984 The Meta whistleblower who made allegations about the social media company's treatment of teenagers has urged Andy Burnham to go further in banning non-disclosure agreements, warning that tech insiders with concerns about AI...",
-      "score": 2.1500000000000004,
+      "publishedAt": "Sat, 28 Nov 2026 05:00:30 GMT",
+      "summary": "Experts suggest AI companies may be sitting on 'bombshell' that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat - a \"bombshell\" revelation about encryption. Depending on what it is, it could have major consequences for the...",
+      "score": 2.25,
       "tags": [
         "tech",
         "rss",
         "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://github.com/convex/convex-backend-skill/issues/64",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Fri, 27 Nov 2026 18:02:45 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.1,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
       ]
     },
     {
@@ -198,13 +198,29 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/watch-cage-the-elephants-stripped-back-cover-of-fontaines-d-c-and-rosalias-where-is-gone-3977128",
-      "title": "Watch Cage The Elephant's stripped-back cover of Fontaines D.C. and Rosalía's 'Where Is Gone?'",
-      "url": "https://www.nme.com/news/music/watch-cage-the-elephants-stripped-back-cover-of-fontaines-d-c-and-rosalias-where-is-gone-3977128",
+      "id": "npr music news:https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
+      "title": "The economics of podcasting and NPR+",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
+      "source": "NPR Music News",
+      "topic": "music",
+      "publishedAt": "Fri, 27 Nov 2026 22:00:00 +0000",
+      "summary": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work? On today's show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money , and how our little corner of the podcast economy works. We'll also explain...",
+      "score": 2.07,
+      "tags": [
+        "music",
+        "news",
+        "rss",
+        "npr"
+      ]
+    },
+    {
+      "id": "nme music news:https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
+      "title": "Lost Daft Punk mix from 1997 discovered, restored and released: \"It's nice to make people happy\"",
+      "url": "https://www.nme.com/news/music/lost-daft-punk-mix-1997-discovered-restored-and-released-3977192",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Fri, 27 Nov 2026 14:49:09 +0000",
-      "summary": "The US band's next album, 'Dying In Reverse', arrives early next year The post Watch Cage The Elephant's stripped-back cover of Fontaines D.C. and Rosalía's 'Where Is Gone?' appeared first on NME .",
+      "publishedAt": "Sat, 28 Nov 2026 10:38:50 +0000",
+      "summary": "The hour-long vinyl mix was rescued from a damaged, mould-covered tape by a team of specialists in Bristol The post Lost Daft Punk mix from 1997 discovered, restored and released: \"It's nice to make people happy\" appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
@@ -221,26 +237,10 @@
       "topic": "music",
       "publishedAt": "Fri, 27 Nov 2026 05:00:00 +0000",
       "summary": "On her first release under her own name, Liz Harris immerses us in the the ambient side of Grouper with two long-form instrumental compositions.",
-      "score": 1.9,
+      "score": 1.75,
       "tags": [
         "music",
         "reviews",
-        "rss",
-        "pitchfork"
-      ]
-    },
-    {
-      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "title": "Snakes & Ladders",
-      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "source": "Pitchfork Best New Albums",
-      "topic": "music",
-      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
-      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
-      "score": 1.7,
-      "tags": [
-        "music",
-        "albums",
         "rss",
         "pitchfork"
       ]
