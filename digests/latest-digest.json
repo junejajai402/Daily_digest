@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-11-29",
-  "builtAt": "2026-11-29T20:29:18.996Z",
-  "lastAttemptedAt": "2026-11-29T20:29:18.686Z",
+  "digestId": "2026-11-30",
+  "builtAt": "2026-12-01T01:58:03.144Z",
+  "lastAttemptedAt": "2026-12-01T01:58:02.577Z",
   "isStale": false,
   "counts": {
-    "rawItems": 103,
-    "dedupedItems": 102,
+    "rawItems": 104,
+    "dedupedItems": 104,
     "digestItems": 15
   },
   "topicCounts": {
@@ -18,6 +18,49 @@
   "sourceFailures": [],
   "items": [
     {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "title": "Will AI Break Cryptography This Week?",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-11-30T22:13:53Z",
+      "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to...",
+      "score": 2.85,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33556",
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33556",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Mon, 30 Nov 2026 16:34:34 GMT",
+      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
+      "score": 2.45,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "title": "Reclaiming AI for the Public Good",
+      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-11-30T12:03:55Z",
+      "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It can also...",
+      "score": 2.55,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
       "id": "sans isc:https://isc.sans.edu/diary/rss/33542",
       "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
       "url": "https://isc.sans.edu/diary/rss/33542",
@@ -25,7 +68,7 @@
       "topic": "security",
       "publishedAt": "Sun, 29 Nov 2026 09:23:32 GMT",
       "summary": "YARA-X's 1.24.0 release brings 8 improvements and 15 bugfixes.",
-      "score": 2.65,
+      "score": 2.4,
       "tags": [
         "security",
         "rss",
@@ -40,63 +83,50 @@
       "topic": "security",
       "publishedAt": "Sun, 29 Nov 2026 09:21:14 GMT",
       "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
-      "score": 2.65,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "title": "Recent Outages Have Economic Causes",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-11-27T12:02:49Z",
-      "summary": "This essay originally appeared in The Guardian . It's an expanded version of the one I posted as \" We Get the Infrastructure We Pay For .\" It's been a bad week for our computerized infrastructure. We've seen outages at Microsoft , the FAA , a handful of banks , United Airlines , an unnamed classified NSA network , and Apple . People should be forgiven for...",
       "score": 2.4,
       "tags": [
         "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "title": "Tracking Incidents of Hacking Using AI Tools",
-      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-11-25T12:08:12Z",
-      "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33544",
-      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33544",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Sun, 29 Nov 2026 09:24:12 GMT",
-      "summary": "The \"SANS 2026 Holiday Hack Challengeâ¢: The Pyramid on the Ice\" is now open and can be found here .",
-      "score": 2.45,
-      "tags": [
-        "security",
         "rss",
         "sans"
       ]
     },
     {
-      "id": "hacker news:https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "id": "the guardian tech:https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "title": "Burnham calls for global action on AI to avoid 'significant harm'",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Mon, 30 Nov 2026 19:44:56 GMT",
+      "summary": "PM says UK's G20 presidency should be 'a line in the sand', as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create \"significant harm\", the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control. Andy Burnham's comments came as it emerged a...",
+      "score": 2.5500000000000003,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "title": "Anthropic says it has cracked form of advanced data protection encryption",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Tue, 01 Dec 2026 00:00:21 GMT",
+      "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic's encryption breakthrough and how will it affect data security? Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers. The revelation came as the $1.3tn (£1tn) company...",
+      "score": 2.5500000000000003,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "hacker news:https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sun, 29 Nov 2026 18:35:02 +0000",
+      "publishedAt": "Mon, 30 Nov 2026 22:58:26 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -107,62 +137,48 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Sun, 29 Nov 2026 15:47:03 GMT",
-      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and...",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://bencane.com/posts/2026-11-25-failover-often/",
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Sun, 29 Nov 2026 17:02:54 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-      "title": "I've joined the Muse mafia: but Meta's new AI assistant is basically a protection racket | Emily Bell",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Sun, 29 Nov 2026 13:00:11 GMT",
-      "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created I am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse , sent me an alert that the Guardian opinion desk had been in touch to ask me to write about Muse, Meta's Hail Mary pass into...",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=rss&amp;at_campaign=rss",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=rss&amp;at_campaign=rss",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions - in charts",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Sat, 28 Nov 2026 11:35:34 GMT",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "score": 1.9000000000000001,
+      "publishedAt": "Tue, 01 Dec 2026 00:04:39 GMT",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "score": 2.1500000000000004,
       "tags": [
         "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "hacker news:https://www.crowdgpt.net/",
+      "title": "CrowdGPT - A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Mon, 30 Nov 2026 19:48:01 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "google ai:https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "topic": "ai",
+      "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "score": 2.58,
+      "tags": [
+        "ai",
+        "official",
+        "google",
         "rss"
       ]
     },
@@ -183,19 +199,35 @@
       ]
     },
     {
-      "id": "google ai:https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google AI",
-      "topic": "ai",
-      "publishedAt": "Thu, 19 Nov 2026 18:00:00 +0000",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "score": 2.23,
+      "id": "nme music news:https://www.nme.com/news/music/uk-ticket-tout-ban-brought-forward-andy-burnham-2027-industry-reaction-3977335",
+      "title": "Music industry celebrates as UK government accelerates ban on ticket touts: \"A real win for music fans everywhere\"",
+      "url": "https://www.nme.com/news/music/uk-ticket-tout-ban-brought-forward-andy-burnham-2027-industry-reaction-3977335",
+      "source": "NME Music News",
+      "topic": "music",
+      "publishedAt": "Tue, 01 Dec 2026 01:11:11 +0000",
+      "summary": "\"Right now touts hoover up tickets in seconds and sell them back to fans at eye-watering prices, and it's ordinary people who lose out,\" said Prime Minister Andy Burnham. \"That's not right, so we're changing it\" The post Music industry celebrates as UK government accelerates ban on ticket touts: \"A real win for music fans everywhere\" appeared first on NME .",
+      "score": 1.93,
       "tags": [
-        "ai",
-        "official",
-        "google",
-        "rss"
+        "music",
+        "news",
+        "rss",
+        "nme"
+      ]
+    },
+    {
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/real-bad-man-fly-anakin-bad-blade/",
+      "title": "Bad Blade",
+      "url": "https://pitchfork.com/reviews/albums/real-bad-man-fly-anakin-bad-blade/",
+      "source": "Pitchfork Album Reviews",
+      "topic": "music",
+      "publishedAt": "Mon, 30 Nov 2026 05:02:00 +0000",
+      "summary": "The Virginia rapper's latest collaborative album is lush and inspired, with an ambling energy that feels born of a creative rush.",
+      "score": 1.9,
+      "tags": [
+        "music",
+        "reviews",
+        "rss",
+        "pitchfork"
       ]
     },
     {
@@ -206,44 +238,12 @@
       "topic": "music",
       "publishedAt": "Fri, 27 Nov 2026 22:00:00 +0000",
       "summary": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work? On today's show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money , and how our little corner of the podcast economy works. We'll also explain...",
-      "score": 1.92,
+      "score": 1.8199999999999998,
       "tags": [
         "music",
         "news",
         "rss",
         "npr"
-      ]
-    },
-    {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/",
-      "title": "Music for Two Films About Water",
-      "url": "https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/",
-      "source": "Pitchfork Album Reviews",
-      "topic": "music",
-      "publishedAt": "Fri, 27 Nov 2026 05:00:00 +0000",
-      "summary": "On her first release under her own name, Liz Harris immerses us in the the ambient side of Grouper with two long-form instrumental compositions.",
-      "score": 1.75,
-      "tags": [
-        "music",
-        "reviews",
-        "rss",
-        "pitchfork"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
-      "title": "Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum",
-      "url": "https://www.nme.com/news/music/damon-albarn-ian-mckellen-free-audio-tours-london-museum-3977218",
-      "source": "NME Music News",
-      "topic": "music",
-      "publishedAt": "Sun, 29 Nov 2026 11:40:37 +0000",
-      "summary": "Six public figures have each selected 10 objects to celebrate the opening of the museum's new home in Smithfield The post Damon Albarn and Ian McKellen among stars for free audio tours of must-see objects at London Museum appeared first on NME .",
-      "score": 1.73,
-      "tags": [
-        "music",
-        "news",
-        "rss",
-        "nme"
       ]
     }
   ]
