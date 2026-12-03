@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-02",
-  "builtAt": "2026-12-02T10:48:32.083Z",
-  "lastAttemptedAt": "2026-12-02T10:48:31.683Z",
+  "digestId": "2026-12-03",
+  "builtAt": "2026-12-03T15:02:31.172Z",
+  "lastAttemptedAt": "2026-12-03T15:02:30.465Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
@@ -17,6 +17,35 @@
   },
   "sourceFailures": [],
   "items": [
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33570",
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "url": "https://isc.sans.edu/diary/rss/33570",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Wed, 02 Dec 2026 20:15:39 GMT",
+      "summary": "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
+      "score": 2.75,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "title": "NSA Urging Transition to Post-Quantum Cryptography",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-03T14:16:20Z",
+      "summary": "The NSA just published a press release -\"NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems\": Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing...",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
     {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
       "title": "Will AI Break Cryptography This Week?",
@@ -37,67 +66,38 @@
       "url": "https://isc.sans.edu/diary/rss/33562",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Tue, 01 Dec 2026 08:46:04 GMT",
+      "publishedAt": "Wed, 02 Dec 2026 19:03:55 GMT",
       "summary": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for vulnerabilities in PHP[ 2 ], or â somewhat outside of the realm of...",
-      "score": 2.4,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-      "title": "A Three-Point Plan for AI Regulation",
-      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-01T12:02:56Z",
-      "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month's elections demonstrated the American public's urgent demand for change. But they also revealed a glaring problem for the Democrats' policy agenda: they haven't presented a compelling plan around AI. This is important, because AI isn't just a political issue...",
       "score": 2.55,
       "tags": [
         "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33564",
-      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-      "url": "https://isc.sans.edu/diary/rss/33564",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Tue, 01 Dec 2026 13:13:06 GMT",
-      "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in addition to the usual diaries dealing with various aspects of cyber security. In these short articles, a...",
-      "score": 2.35,
-      "tags": [
-        "security",
         "rss",
         "sans"
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "title": "Reclaiming AI for the Public Good",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-11-30T12:03:55Z",
-      "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It can also...",
-      "score": 2.4,
+      "publishedAt": "2026-12-03T12:08:45Z",
+      "summary": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government's position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are secret orders issued under Section 253 of the Investigatory Powers Act 2016 , which gives the UK...",
+      "score": 2.45,
       "tags": [
         "security",
         "feed"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-      "title": "OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "id": "the guardian tech:https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+      "title": "Australia's planned AI copyright shake-up in doubt as Coalition declares it's 'not convinced'",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Tue, 01 Dec 2026 18:07:21 GMT",
-      "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI's frontier model has cracked the most difficult cyber-challenge ever set by the UK's AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward in...",
-      "score": 2.6500000000000004,
+      "publishedAt": "Thu, 03 Dec 2026 14:00:18 GMT",
+      "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI \"hasn't made a convincing case\" to change Australian copyright law, with resistance firming to Labor's looming legislation threatening to shatter hopes...",
+      "score": 2.75,
       "tags": [
         "tech",
         "rss",
@@ -105,57 +105,12 @@
       ]
     },
     {
-      "id": "hacker news:https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations/",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "id": "hacker news:https://www.grilled.media/feed-a-bee/",
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Wed, 02 Dec 2026 01:56:11 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.5,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Wed, 02 Dec 2026 07:15:18 GMT",
-      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-      "title": "Top Republican accuses Jensen Huang of 'wilful blindness' after Nvidia CEO appears before House members",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Wed, 02 Dec 2026 04:13:24 GMT",
-      "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of \"wilful blindness\" to national security concerns, after the CEO of Nvidia appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that...",
-      "score": 2.35,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://deepmind.google/models/gemma/cellgemma/",
-      "title": "CellGemma - Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Wed, 02 Dec 2026 08:41:23 +0000",
+      "publishedAt": "Thu, 03 Dec 2026 14:43:06 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -166,14 +121,59 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "title": "OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Tue, 01 Dec 2026 18:07:21 GMT",
+      "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI's frontier model has cracked the most difficult cyber-challenge ever set by the UK's AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward in...",
+      "score": 2.5,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Cyber security and quantum warning - how worried should we be?",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Thu, 03 Dec 2026 12:48:28 GMT",
+      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "score": 2.1500000000000004,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "hacker news:https://ai-killchain.airwars.org",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Thu, 03 Dec 2026 08:18:38 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "openai news:https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "score": 2.47,
+      "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "score": 2.72,
       "tags": [
         "ai",
         "official",
@@ -198,30 +198,14 @@
       ]
     },
     {
-      "id": "npr music news:https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
-      "title": "Remembering Warren Buffett's big bet",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
-      "source": "NPR Music News",
-      "topic": "music",
-      "publishedAt": "Wed, 02 Dec 2026 08:00:00 +0000",
-      "summary": "Warren Buffett has died. And at Planet Money , we're remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there's that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most brainless,...",
-      "score": 1.97,
-      "tags": [
-        "music",
-        "news",
-        "rss",
-        "npr"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/go-west-guitarist-and-co-founder-richard-drummie-dies-aged-67-quite-simply-a-lovely-man-gone-too-soon-3977402",
-      "title": "Go West guitarist and co-founder Richard Drummie dies, aged 67: \"Quite simply, a lovely man, gone too soon\"",
-      "url": "https://www.nme.com/news/music/go-west-guitarist-and-co-founder-richard-drummie-dies-aged-67-quite-simply-a-lovely-man-gone-too-soon-3977402",
+      "id": "nme music news:https://www.nme.com/news/music/taylor-swift-hits-back-ai-music-fake-photos-wedding-its-all-weird-3977667",
+      "title": "Taylor Swift hits back at AI music and \"fake\" photos of her wedding: \"It's all weird\"",
+      "url": "https://www.nme.com/news/music/taylor-swift-hits-back-ai-music-fake-photos-wedding-its-all-weird-3977667",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Tue, 01 Dec 2026 15:43:44 +0000",
-      "summary": "Rick Astley, Duran Duran, Nik Kershaw, Bros and Beverley Knight are among those who paid tribute to the late pop star The post Go West guitarist and co-founder Richard Drummie dies, aged 67: \"Quite simply, a lovely man, gone too soon\" appeared first on NME .",
-      "score": 1.8299999999999998,
+      "publishedAt": "Thu, 03 Dec 2026 14:42:58 +0000",
+      "summary": "The singer has called for greater protections for artists after filing to trademark her voice and image earlier this year The post Taylor Swift hits back at AI music and \"fake\" photos of her wedding: \"It's all weird\" appeared first on NME .",
+      "score": 1.93,
       "tags": [
         "music",
         "news",
@@ -230,13 +214,29 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/peter-gabriel-o-i/",
-      "title": "o\\i",
-      "url": "https://pitchfork.com/reviews/albums/peter-gabriel-o-i/",
+      "id": "npr music news:https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
+      "title": "The economics of podcasting and NPR+",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
+      "source": "NPR Music News",
+      "topic": "music",
+      "publishedAt": "Fri, 27 Nov 2026 22:00:00 +0000",
+      "summary": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work? On today's show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money , and how our little corner of the podcast economy works. We'll also explain...",
+      "score": 1.8199999999999998,
+      "tags": [
+        "music",
+        "news",
+        "rss",
+        "npr"
+      ]
+    },
+    {
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/stars-revenge-stars-revenge-ii/",
+      "title": "Star's Revenge II",
+      "url": "https://pitchfork.com/reviews/albums/stars-revenge-stars-revenge-ii/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Wed, 02 Dec 2026 05:03:00 +0000",
-      "summary": "The art-rocker's 80-minute follow-up to 2023's i/o could use some editing, but its best moments reveal an artist still driven by a restless intellectual curiosity.",
+      "publishedAt": "Thu, 03 Dec 2026 05:03:00 +0000",
+      "summary": "The band led by Geese guitarist Emily Green and Sunflower Bean drummer Olive Faber cuts loose with no-frills rock music on its pleasantly familiar second album.",
       "score": 1.7999999999999998,
       "tags": [
         "music",
