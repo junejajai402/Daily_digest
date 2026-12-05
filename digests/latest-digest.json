@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-04",
-  "builtAt": "2026-12-04T20:47:50.401Z",
-  "lastAttemptedAt": "2026-12-04T20:47:49.979Z",
+  "digestId": "2026-12-05",
+  "builtAt": "2026-12-05T20:27:27.762Z",
+  "lastAttemptedAt": "2026-12-05T20:27:26.920Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
-    "dedupedItems": 103,
+    "dedupedItems": 104,
     "digestItems": 15
   },
   "topicCounts": {
@@ -17,50 +17,6 @@
   },
   "sourceFailures": [],
   "items": [
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-04T12:02:54Z",
-      "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: \"SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.\"...",
-      "score": 2.65,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33570",
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "url": "https://isc.sans.edu/diary/rss/33570",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Wed, 02 Dec 2026 20:15:39 GMT",
-      "summary": "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
-      "score": 2.6,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33568",
-      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Thu, 03 Dec 2026 22:54:45 GMT",
-      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
-      "score": 2.55,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
     {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
       "title": "Will AI Break Cryptography This Week?",
@@ -76,14 +32,14 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33576",
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33576",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33570",
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "url": "https://isc.sans.edu/diary/rss/33570",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Fri, 04 Dec 2026 17:26:31 GMT",
-      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java's BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified...",
-      "score": 2.45,
+      "publishedAt": "Wed, 02 Dec 2026 20:15:39 GMT",
+      "summary": "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
+      "score": 2.5,
       "tags": [
         "security",
         "rss",
@@ -91,27 +47,101 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-04T12:02:54Z",
+      "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: \"SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.\"...",
+      "score": 2.4,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33568",
+      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33568",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Thu, 03 Dec 2026 22:54:45 GMT",
+      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
+      "score": 2.4,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-03T17:10:39Z",
+      "summary": "The NSA just published a press release -\"NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems\": Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing...",
+      "score": 2.4,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+      "title": "Jensen Huang said 'I don't recall' 138 times during closed-door testimony, transcript shows",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Sat, 05 Dec 2026 01:35:10 GMT",
+      "summary": "Lawmakers release transcript of their questioning CEO on Nvidia's business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his...",
+      "score": 2.45,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "hacker news:https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=rss&amp;at_campaign=rss",
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Fri, 04 Dec 2026 12:41:08 GMT",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "score": 2.35,
+      "publishedAt": "Sat, 05 Dec 2026 07:48:33 GMT",
+      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+      "score": 2.25,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "id": "the guardian tech:https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 04 Dec 2026 12:01:26 GMT",
-      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO Business live - latest updates OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its...",
+      "publishedAt": "Sat, 05 Dec 2026 19:15:21 GMT",
+      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies...",
       "score": 2.35,
       "tags": [
         "tech",
@@ -120,12 +150,12 @@
       ]
     },
     {
-      "id": "hacker news:https://an.dywa.ng/ecc.html",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
+      "id": "hacker news:https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Fri, 04 Dec 2026 16:00:11 +0000",
+      "publishedAt": "Sat, 05 Dec 2026 14:23:49 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -133,36 +163,6 @@
         "community",
         "rss",
         "hacker-news"
-      ]
-    },
-    {
-      "id": "hacker news:https://spectrum.ieee.org/anthropic-ipo-security",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Fri, 04 Dec 2026 18:03:19 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Fri, 04 Dec 2026 18:26:00 GMT",
-      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss"
       ]
     },
     {
@@ -173,7 +173,7 @@
       "topic": "ai",
       "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "score": 2.5700000000000003,
+      "score": 2.47,
       "tags": [
         "ai",
         "official",
@@ -198,14 +198,14 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/gaming-news/justice-grand-theft-auto-6-score-teaser-tracks-full-tracklist-release-3977790",
-      "title": "Justice share two new 'Grand Theft Auto 6' anthems ahead of full score release",
-      "url": "https://www.nme.com/news/gaming-news/justice-grand-theft-auto-6-score-teaser-tracks-full-tracklist-release-3977790",
+      "id": "nme music news:https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+      "title": "Ronnie Wood calls Rolling Stones' live hiatus \"frustrating\" as he hints at more shows",
+      "url": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Fri, 04 Dec 2026 14:37:18 +0000",
-      "summary": "'Ambulance Ride' and 'Speedboat Sunset' are available to stream now The post Justice share two new 'Grand Theft Auto 6' anthems ahead of full score release appeared first on NME .",
-      "score": 2.13,
+      "publishedAt": "Sat, 05 Dec 2026 11:46:22 +0000",
+      "summary": "\"We'll wait until [Keith Richards is] feeling better\" The post Ronnie Wood calls Rolling Stones' live hiatus \"frustrating\" as he hints at more shows appeared first on NME .",
+      "score": 1.93,
       "tags": [
         "music",
         "news",
@@ -214,13 +214,13 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/serpentwithfeet-sentinel-ep/",
-      "title": "sentinel EP",
-      "url": "https://pitchfork.com/reviews/albums/serpentwithfeet-sentinel-ep/",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
+      "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Fri, 04 Dec 2026 05:02:00 +0000",
-      "summary": "After two albums of joyous R&B, the singer and producer returns to more experimental terrain on an EP dedicated to the lovers who watch over us.",
+      "publishedAt": "Sat, 05 Dec 2026 05:00:00 +0000",
+      "summary": "Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It's a snapshot of what's popular now and what will be popular for years to come.",
       "score": 1.9,
       "tags": [
         "music",
