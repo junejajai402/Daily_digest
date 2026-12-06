@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-05",
-  "builtAt": "2026-12-05T20:27:27.762Z",
-  "lastAttemptedAt": "2026-12-05T20:27:26.920Z",
+  "digestId": "2026-12-06",
+  "builtAt": "2026-12-06T20:28:33.486Z",
+  "lastAttemptedAt": "2026-12-06T20:28:32.886Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
-    "dedupedItems": 104,
+    "dedupedItems": 103,
     "digestItems": 15
   },
   "topicCounts": {
@@ -83,7 +83,7 @@
       "topic": "security",
       "publishedAt": "2026-12-03T17:10:39Z",
       "summary": "The NSA just published a press release -\"NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems\": Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing...",
-      "score": 2.4,
+      "score": 2.3,
       "tags": [
         "security",
         "feed"
@@ -97,7 +97,7 @@
       "topic": "tech",
       "publishedAt": "Sat, 05 Dec 2026 01:35:10 GMT",
       "summary": "Lawmakers release transcript of their questioning CEO on Nvidia's business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his...",
-      "score": 2.45,
+      "score": 2.3000000000000003,
       "tags": [
         "tech",
         "rss",
@@ -105,12 +105,12 @@
       ]
     },
     {
-      "id": "hacker news:https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "id": "hacker news:https://hy.tencent.ai/research/hymath?langversion=en",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "publishedAt": "Sun, 06 Dec 2026 16:04:41 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -118,6 +118,35 @@
         "community",
         "rss",
         "hacker-news"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=rss&amp;at_campaign=rss",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Sat, 05 Dec 2026 20:56:26 GMT",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "score": 2.25,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Sun, 06 Dec 2026 10:28:41 GMT",
+      "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be...",
+      "score": 2.1500000000000004,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
       ]
     },
     {
@@ -128,41 +157,10 @@
       "topic": "tech",
       "publishedAt": "Sat, 05 Dec 2026 07:48:33 GMT",
       "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "score": 2.25,
+      "score": 2.1,
       "tags": [
         "tech",
         "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Sat, 05 Dec 2026 19:15:21 GMT",
-      "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies...",
-      "score": 2.35,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Sat, 05 Dec 2026 14:23:49 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
       ]
     },
     {
@@ -189,7 +187,7 @@
       "topic": "ai",
       "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
       "summary": "Here are Google's latest AI updates from November 2026",
-      "score": 2.33,
+      "score": 2.23,
       "tags": [
         "ai",
         "official",
@@ -198,35 +196,19 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
-      "title": "Ronnie Wood calls Rolling Stones' live hiatus \"frustrating\" as he hints at more shows",
-      "url": "https://www.nme.com/news/music/keith-richards-says-the-rolling-stones-live-hiatus-is-frustrating-3977870",
+      "id": "nme music news:https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
+      "title": "Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore's 'Free Palestine Tour'",
+      "url": "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Sat, 05 Dec 2026 11:46:22 +0000",
-      "summary": "\"We'll wait until [Keith Richards is] feeling better\" The post Ronnie Wood calls Rolling Stones' live hiatus \"frustrating\" as he hints at more shows appeared first on NME .",
+      "publishedAt": "Sun, 06 Dec 2026 11:42:30 +0000",
+      "summary": "\"The aim is to silence and intimidate, and the chilling effect extends far beyond one act\" The post Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore's 'Free Palestine Tour' appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
         "news",
         "rss",
         "nme"
-      ]
-    },
-    {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
-      "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-      "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
-      "source": "Pitchfork Album Reviews",
-      "topic": "music",
-      "publishedAt": "Sat, 05 Dec 2026 05:00:00 +0000",
-      "summary": "Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It's a snapshot of what's popular now and what will be popular for years to come.",
-      "score": 1.9,
-      "tags": [
-        "music",
-        "reviews",
-        "rss",
-        "pitchfork"
       ]
     },
     {
@@ -243,6 +225,22 @@
         "news",
         "rss",
         "npr"
+      ]
+    },
+    {
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
+      "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
+      "source": "Pitchfork Album Reviews",
+      "topic": "music",
+      "publishedAt": "Sat, 05 Dec 2026 05:00:00 +0000",
+      "summary": "Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It's a snapshot of what's popular now and what will be popular for years to come.",
+      "score": 1.75,
+      "tags": [
+        "music",
+        "reviews",
+        "rss",
+        "pitchfork"
       ]
     }
   ]
