@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-07",
-  "builtAt": "2026-12-08T01:57:42.811Z",
-  "lastAttemptedAt": "2026-12-08T01:57:42.123Z",
+  "digestId": "2026-12-08",
+  "builtAt": "2026-12-08T23:31:16.442Z",
+  "lastAttemptedAt": "2026-12-08T23:31:15.655Z",
   "isStale": false,
   "counts": {
     "rawItems": 105,
@@ -18,6 +18,35 @@
   "sourceFailures": [],
   "items": [
     {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "title": "What Apple Knows About Its Users",
+      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-08T12:08:25Z",
+      "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by...",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33588",
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Tue, 08 Dec 2026 22:19:54 GMT",
+      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
       "title": "Privacy Violations in LLMs",
       "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
@@ -25,7 +54,7 @@
       "topic": "security",
       "publishedAt": "2026-12-07T12:03:26Z",
       "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted...",
-      "score": 2.75,
+      "score": 2.6,
       "tags": [
         "security",
         "feed"
@@ -39,7 +68,7 @@
       "topic": "security",
       "publishedAt": "Mon, 07 Dec 2026 20:05:35 GMT",
       "summary": "If you've been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.",
-      "score": 2.65,
+      "score": 2.4,
       "tags": [
         "security",
         "rss",
@@ -47,28 +76,14 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "title": "Will AI Break Cryptography This Week?",
-      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-01T02:01:25Z",
-      "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to...",
-      "score": 2.5,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33570",
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "url": "https://isc.sans.edu/diary/rss/33570",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33578",
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "url": "https://isc.sans.edu/diary/rss/33578",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Wed, 02 Dec 2026 20:15:39 GMT",
-      "summary": "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
-      "score": 2.5,
+      "publishedAt": "Sun, 06 Dec 2026 21:21:01 GMT",
+      "summary": "A new major Wireshark version was released: version 5 .",
+      "score": 2.4,
       "tags": [
         "security",
         "rss",
@@ -76,41 +91,12 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33584",
-      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33584",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Mon, 07 Dec 2026 21:49:52 GMT",
-      "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And every time I say it, one of the sets of...",
-      "score": 2.45,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=rss&amp;at_campaign=rss",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Mon, 07 Dec 2026 10:47:52 GMT",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "score": 2.45,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "hacker news:https://news.ycombinator.com/item?id=50796504",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
+      "id": "hacker news:https://openrouter.ai/state-of-ai/2026",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Mon, 07 Dec 2026 15:39:06 +0000",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:16 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -121,13 +107,13 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-      "title": "AI is raising concerns over digital security: tell us how you are responding",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+      "title": "OpenAI claims breakthrough on century-old mathematics question",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Mon, 07 Dec 2026 13:16:42 GMT",
-      "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future...",
+      "publishedAt": "Tue, 08 Dec 2026 11:00:48 GMT",
+      "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI's assistance OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of...",
       "score": 2.25,
       "tags": [
         "tech",
@@ -136,13 +122,13 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=rss&amp;at_campaign=rss",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=rss&amp;at_campaign=rss",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Tue, 08 Dec 2026 01:09:29 GMT",
-      "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+      "publishedAt": "Tue, 08 Dec 2026 23:21:10 GMT",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
       "score": 2.1500000000000004,
       "tags": [
         "tech",
@@ -150,13 +136,27 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "title": "Elon Musk's Tesla and SpaceX end merger talks",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=rss&amp;at_campaign=rss",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT",
+      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "score": 2.1500000000000004,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "title": "Microsoft calls for urgent safety laws as it says AI is 'slipping beyond our control'",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Mon, 07 Dec 2026 18:08:42 GMT",
-      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were 'unable to reach agreement' The billionaire Elon Musk's Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world's biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had...",
+      "publishedAt": "Tue, 08 Dec 2026 14:22:39 GMT",
+      "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying 'bold action' needed to protect public AI is \"veering off course\" and \"slipping beyond our control\", Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest investors in OpenAI...",
       "score": 2.1500000000000004,
       "tags": [
         "tech",
@@ -165,30 +165,14 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/the-demand-for-frontier-intelligence",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
-      "topic": "ai",
-      "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "score": 2.47,
-      "tags": [
-        "ai",
-        "official",
-        "openai",
-        "rss"
-      ]
-    },
-    {
-      "id": "google ai:https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "title": "Join Google and Kaggle's new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "id": "google ai:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI",
       "topic": "ai",
-      "publishedAt": "Mon, 07 Dec 2026 18:00:00 +0000",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "score": 2.3800000000000003,
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "score": 2.58,
       "tags": [
         "ai",
         "official",
@@ -197,14 +181,30 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/celine-dion-adds-show-first-ever-artist-headline-three-nights-bst-hyde-park-3978018",
-      "title": "Celine Dion announces new show to become first ever artist to headline three nights at BST Hyde Park",
-      "url": "https://www.nme.com/news/music/celine-dion-adds-show-first-ever-artist-headline-three-nights-bst-hyde-park-3978018",
+      "id": "openai news:https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "topic": "ai",
+      "publishedAt": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm's teams.",
+      "score": 2.52,
+      "tags": [
+        "ai",
+        "official",
+        "openai",
+        "rss"
+      ]
+    },
+    {
+      "id": "nme music news:https://www.nme.com/news/music/christine-the-queens-airs-new-material-at-intimate-london-return-3978126",
+      "title": "Christine & The Queens airs new material at intimate London return",
+      "url": "https://www.nme.com/news/music/christine-the-queens-airs-new-material-at-intimate-london-return-3978126",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Mon, 07 Dec 2026 16:48:40 +0000",
-      "summary": "\"The love and excitement from everyone has been so incredible, and I can't wait to be back\" The post Celine Dion announces new show to become first ever artist to headline three nights at BST Hyde Park appeared first on NME .",
-      "score": 1.93,
+      "publishedAt": "Tue, 08 Dec 2026 17:44:17 +0000",
+      "summary": "Chris showcased two unreleased songs and dusted off some rarely played fan favourites ahead of a new album and bigger tour in 2027 The post Christine & The Queens airs new material at intimate London return appeared first on NME .",
+      "score": 2.13,
       "tags": [
         "music",
         "news",
@@ -229,17 +229,17 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
-      "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-      "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
-      "source": "Pitchfork Album Reviews",
+      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "title": "Snakes & Ladders",
+      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "source": "Pitchfork Best New Albums",
       "topic": "music",
-      "publishedAt": "Sat, 05 Dec 2026 05:00:00 +0000",
-      "summary": "Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It's a snapshot of what's popular now and what will be popular for years to come.",
-      "score": 1.75,
+      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
+      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
+      "score": 1.7,
       "tags": [
         "music",
-        "reviews",
+        "albums",
         "rss",
         "pitchfork"
       ]
