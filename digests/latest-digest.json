@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-06",
-  "builtAt": "2026-12-06T20:28:33.486Z",
-  "lastAttemptedAt": "2026-12-06T20:28:32.886Z",
+  "digestId": "2026-12-07",
+  "builtAt": "2026-12-08T01:57:42.811Z",
+  "lastAttemptedAt": "2026-12-08T01:57:42.123Z",
   "isStale": false,
   "counts": {
-    "rawItems": 104,
-    "dedupedItems": 103,
+    "rawItems": 105,
+    "dedupedItems": 104,
     "digestItems": 15
   },
   "topicCounts": {
@@ -17,6 +17,35 @@
   },
   "sourceFailures": [],
   "items": [
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-07T12:03:26Z",
+      "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted...",
+      "score": 2.75,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33582",
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33582",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Mon, 07 Dec 2026 20:05:35 GMT",
+      "summary": "If you've been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
     {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
       "title": "Will AI Break Cryptography This Week?",
@@ -47,28 +76,14 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-04T12:02:54Z",
-      "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: \"SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.\"...",
-      "score": 2.4,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33568",
-      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33568",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33584",
+      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33584",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Thu, 03 Dec 2026 22:54:45 GMT",
-      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
-      "score": 2.4,
+      "publishedAt": "Mon, 07 Dec 2026 21:49:52 GMT",
+      "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And every time I say it, one of the sets of...",
+      "score": 2.45,
       "tags": [
         "security",
         "rss",
@@ -76,41 +91,26 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-03T17:10:39Z",
-      "summary": "The NSA just published a press release -\"NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems\": Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing...",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
-      "title": "Jensen Huang said 'I don't recall' 138 times during closed-door testimony, transcript shows",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
-      "source": "The Guardian Tech",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=rss&amp;at_campaign=rss",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Sat, 05 Dec 2026 01:35:10 GMT",
-      "summary": "Lawmakers release transcript of their questioning CEO on Nvidia's business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his...",
-      "score": 2.3000000000000003,
+      "publishedAt": "Mon, 07 Dec 2026 10:47:52 GMT",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "score": 2.45,
       "tags": [
         "tech",
-        "rss",
-        "guardian"
+        "rss"
       ]
     },
     {
-      "id": "hacker news:https://hy.tencent.ai/research/hymath?langversion=en",
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "id": "hacker news:https://news.ycombinator.com/item?id=50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sun, 06 Dec 2026 16:04:41 +0000",
+      "publishedAt": "Mon, 07 Dec 2026 15:39:06 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -121,28 +121,14 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=rss&amp;at_campaign=rss",
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Sat, 05 Dec 2026 20:56:26 GMT",
-      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "score": 2.25,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-      "title": "UK business secretary rejects calls for new law to regulate AI",
-      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+      "title": "AI is raising concerns over digital security: tell us how you are responding",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Sun, 06 Dec 2026 10:28:41 GMT",
-      "summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be...",
-      "score": 2.1500000000000004,
+      "publishedAt": "Mon, 07 Dec 2026 13:16:42 GMT",
+      "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future...",
+      "score": 2.25,
       "tags": [
         "tech",
         "rss",
@@ -150,17 +136,32 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=rss&amp;at_campaign=rss",
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=rss&amp;at_campaign=rss",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Sat, 05 Dec 2026 07:48:33 GMT",
-      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "score": 2.1,
+      "publishedAt": "Tue, 08 Dec 2026 01:09:29 GMT",
+      "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+      "score": 2.1500000000000004,
       "tags": [
         "tech",
         "rss"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "title": "Elon Musk's Tesla and SpaceX end merger talks",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Mon, 07 Dec 2026 18:08:42 GMT",
+      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were 'unable to reach agreement' The billionaire Elon Musk's Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world's biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had...",
+      "score": 2.1500000000000004,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
       ]
     },
     {
@@ -180,14 +181,14 @@
       ]
     },
     {
-      "id": "google ai:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "id": "google ai:https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "Join Google and Kaggle's new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI",
       "topic": "ai",
-      "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "summary": "Here are Google's latest AI updates from November 2026",
-      "score": 2.23,
+      "publishedAt": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "score": 2.3800000000000003,
       "tags": [
         "ai",
         "official",
@@ -196,13 +197,13 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
-      "title": "Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore's 'Free Palestine Tour'",
-      "url": "https://www.nme.com/news/music/kneecap-janelle-monae-ms-rachel-mark-ruffalo-letter-venues-rejecting-macklemore-palestine-tour-3977910",
+      "id": "nme music news:https://www.nme.com/news/music/celine-dion-adds-show-first-ever-artist-headline-three-nights-bst-hyde-park-3978018",
+      "title": "Celine Dion announces new show to become first ever artist to headline three nights at BST Hyde Park",
+      "url": "https://www.nme.com/news/music/celine-dion-adds-show-first-ever-artist-headline-three-nights-bst-hyde-park-3978018",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Sun, 06 Dec 2026 11:42:30 +0000",
-      "summary": "\"The aim is to silence and intimidate, and the chilling effect extends far beyond one act\" The post Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore's 'Free Palestine Tour' appeared first on NME .",
+      "publishedAt": "Mon, 07 Dec 2026 16:48:40 +0000",
+      "summary": "\"The love and excitement from everyone has been so incredible, and I can't wait to be back\" The post Celine Dion announces new show to become first ever artist to headline three nights at BST Hyde Park appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
