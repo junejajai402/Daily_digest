@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-08",
-  "builtAt": "2026-12-08T23:31:16.442Z",
-  "lastAttemptedAt": "2026-12-08T23:31:15.655Z",
+  "digestId": "2026-12-09",
+  "builtAt": "2026-12-10T02:58:29.017Z",
+  "lastAttemptedAt": "2026-12-10T02:58:28.538Z",
   "isStale": false,
   "counts": {
     "rawItems": 105,
@@ -18,27 +18,13 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "title": "What Apple Knows About Its Users",
-      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-08T12:08:25Z",
-      "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by...",
-      "score": 2.65,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33588",
-      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-      "url": "https://isc.sans.edu/diary/rss/33588",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33592",
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33592",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Tue, 08 Dec 2026 22:19:54 GMT",
-      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
+      "publishedAt": "Wed, 09 Dec 2026 18:20:17 GMT",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .",
       "score": 2.65,
       "tags": [
         "security",
@@ -61,14 +47,28 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33582",
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33582",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "title": "AI's Cryptography Breakthroughs Present a Danger-and an Opportunity",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-09T12:03:33Z",
+      "summary": "This essay originally appeared in The Guardian . It's been a crazy week for cryptography and AI. For those who aren't following the details, cryptography is the complex mathematics of modern secret codes. It's what lets us do email, banking and other transactions knowing our messages won't be intercepted in transit. Getting that math right underpins pretty...",
+      "score": 2.55,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33594",
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33594",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Mon, 07 Dec 2026 20:05:35 GMT",
-      "summary": "If you've been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.",
-      "score": 2.4,
+      "publishedAt": "Wed, 09 Dec 2026 18:12:08 GMT",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server only accepts requests that come through it. By origin, I mean the server that actually hosts the site. Anything that...",
+      "score": 2.45,
       "tags": [
         "security",
         "rss",
@@ -76,27 +76,71 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33578",
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "url": "https://isc.sans.edu/diary/rss/33578",
-      "source": "SANS ISC",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "title": "What Apple Knows About Its Users",
+      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "Sun, 06 Dec 2026 21:21:01 GMT",
-      "summary": "A new major Wireshark version was released: version 5 .",
+      "publishedAt": "2026-12-08T12:08:25Z",
+      "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by...",
       "score": 2.4,
       "tags": [
         "security",
-        "rss",
-        "sans"
+        "feed"
       ]
     },
     {
-      "id": "hacker news:https://openrouter.ai/state-of-ai/2026",
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Wed, 09 Dec 2026 17:11:36 GMT",
+      "summary": "Moonshot's Kimi K3.1 Pro can equal Anthropic's Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US's most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among...",
+      "score": 2.5500000000000003,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "hacker news:https://weightspacelabs.ai/theta/",
+      "title": "Theta - A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Tue, 08 Dec 2026 17:00:16 +0000",
+      "publishedAt": "Wed, 09 Dec 2026 14:59:58 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.5,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Wed, 09 Dec 2026 17:45:48 GMT",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "score": 2.1500000000000004,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "hacker news:https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-code-inj-8zuterfw",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Thu, 10 Dec 2026 00:10:33 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -107,13 +151,13 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-      "title": "OpenAI claims breakthrough on century-old mathematics question",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+      "title": "'Highly likely' Iran was behind cyber-attack on UK firm, says security minister",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Tue, 08 Dec 2026 11:00:48 GMT",
-      "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI's assistance OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of...",
+      "publishedAt": "Wed, 09 Dec 2026 11:45:11 GMT",
+      "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against \"industrial devices\", the British government has confirmed. Dan Jarvis, the UK security minister, said it was \"highly...",
       "score": 2.25,
       "tags": [
         "tech",
@@ -122,56 +166,29 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=rss&amp;at_campaign=rss",
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Tue, 08 Dec 2026 23:21:10 GMT",
-      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "score": 2.1500000000000004,
+      "id": "openai news:https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "topic": "ai",
+      "publishedAt": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "score": 2.62,
       "tags": [
-        "tech",
+        "ai",
+        "official",
+        "openai",
         "rss"
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-      "title": "Microsoft calls for urgent safety laws as it says AI is 'slipping beyond our control'",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Tue, 08 Dec 2026 14:22:39 GMT",
-      "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying 'bold action' needed to protect public AI is \"veering off course\" and \"slipping beyond our control\", Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest investors in OpenAI...",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "google ai:https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "id": "google ai:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "Google AI",
       "topic": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "score": 2.58,
       "tags": [
         "ai",
@@ -181,35 +198,35 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/millennium-expands-openai-access",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI News",
-      "topic": "ai",
-      "publishedAt": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm's teams.",
-      "score": 2.52,
-      "tags": [
-        "ai",
-        "official",
-        "openai",
-        "rss"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/christine-the-queens-airs-new-material-at-intimate-london-return-3978126",
-      "title": "Christine & The Queens airs new material at intimate London return",
-      "url": "https://www.nme.com/news/music/christine-the-queens-airs-new-material-at-intimate-london-return-3978126",
+      "id": "nme music news:https://www.nme.com/news/music/phoebe-bridgers-david-byrne-and-james-blake-on-how-theyd-write-james-bond-theme-song-3978360",
+      "title": "Phoebe Bridgers, David Byrne and James Blake discuss how they'd approach writing next 'James Bond' theme",
+      "url": "https://www.nme.com/news/music/phoebe-bridgers-david-byrne-and-james-blake-on-how-theyd-write-james-bond-theme-song-3978360",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Tue, 08 Dec 2026 17:44:17 +0000",
-      "summary": "Chris showcased two unreleased songs and dusted off some rarely played fan favourites ahead of a new album and bigger tour in 2027 The post Christine & The Queens airs new material at intimate London return appeared first on NME .",
-      "score": 2.13,
+      "publishedAt": "Wed, 09 Dec 2026 15:48:53 +0000",
+      "summary": "The artists appeared in a roundtable chat together alongside Charli XCX, who said Bond bosses \"wouldn't ask\" her to pen a track for the film franchise The post Phoebe Bridgers, David Byrne and James Blake discuss how they'd approach writing next 'James Bond' theme appeared first on NME .",
+      "score": 1.93,
       "tags": [
         "music",
         "news",
         "rss",
         "nme"
+      ]
+    },
+    {
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/",
+      "title": "Shy Occult / Laters EP",
+      "url": "https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/",
+      "source": "Pitchfork Album Reviews",
+      "topic": "music",
+      "publishedAt": "Wed, 09 Dec 2026 05:03:00 +0000",
+      "summary": "The UK producer's latest meditation on rave nostalgia stretches two tracks of ghostly breaks and crumbling 2-step grooves to epic, sprawling-some might say meandering-extremes.",
+      "score": 1.9,
+      "tags": [
+        "music",
+        "reviews",
+        "rss",
+        "pitchfork"
       ]
     },
     {
@@ -226,22 +243,6 @@
         "news",
         "rss",
         "npr"
-      ]
-    },
-    {
-      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "title": "Snakes & Ladders",
-      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "source": "Pitchfork Best New Albums",
-      "topic": "music",
-      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
-      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
-      "score": 1.7,
-      "tags": [
-        "music",
-        "albums",
-        "rss",
-        "pitchfork"
       ]
     }
   ]
