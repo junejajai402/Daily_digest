@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-09",
-  "builtAt": "2026-12-10T02:58:29.017Z",
-  "lastAttemptedAt": "2026-12-10T02:58:28.538Z",
+  "digestId": "2026-12-11",
+  "builtAt": "2026-12-11T05:50:50.604Z",
+  "lastAttemptedAt": "2026-12-11T05:50:50.068Z",
   "isStale": false,
   "counts": {
-    "rawItems": 105,
-    "dedupedItems": 104,
+    "rawItems": 104,
+    "dedupedItems": 101,
     "digestItems": 15
   },
   "topicCounts": {
@@ -18,18 +18,32 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33592",
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33592",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33600",
+      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33600",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Wed, 09 Dec 2026 18:20:17 GMT",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .",
+      "publishedAt": "Thu, 10 Dec 2026 20:25:34 GMT",
+      "summary": "UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch *sounds* more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this issue is already exploited. This is a new vulnerability with new CVE number CVE-2026-105519.",
       "score": 2.65,
       "tags": [
         "security",
         "rss",
         "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "title": "Character.ai Wants to Sell Its Personal Data",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-10T12:04:26Z",
+      "summary": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we've seen data as a valuable asset in a bankruptcy proceeding.",
+      "score": 2.55,
+      "tags": [
+        "security",
+        "feed"
       ]
     },
     {
@@ -40,34 +54,20 @@
       "topic": "security",
       "publishedAt": "2026-12-07T12:03:26Z",
       "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted...",
-      "score": 2.6,
+      "score": 2.5,
       "tags": [
         "security",
         "feed"
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "title": "AI's Cryptography Breakthroughs Present a Danger-and an Opportunity",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-09T12:03:33Z",
-      "summary": "This essay originally appeared in The Guardian . It's been a crazy week for cryptography and AI. For those who aren't following the details, cryptography is the complex mathematics of modern secret codes. It's what lets us do email, banking and other transactions knowing our messages won't be intercepted in transit. Getting that math right underpins pretty...",
-      "score": 2.55,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33594",
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33594",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33604",
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33604",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Wed, 09 Dec 2026 18:12:08 GMT",
-      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server only accepts requests that come through it. By origin, I mean the server that actually hosts the site. Anything that...",
+      "publishedAt": "Fri, 11 Dec 2026 00:05:04 GMT",
+      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by...",
       "score": 2.45,
       "tags": [
         "security",
@@ -76,41 +76,27 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "title": "What Apple Knows About Its Users",
-      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "source": "Schneier on Security",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33602",
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33602",
+      "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "2026-12-08T12:08:25Z",
-      "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by...",
-      "score": 2.4,
+      "publishedAt": "Fri, 11 Dec 2026 00:04:25 GMT",
+      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday's earlier diary .",
+      "score": 2.45,
       "tags": [
         "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Wed, 09 Dec 2026 17:11:36 GMT",
-      "summary": "Moonshot's Kimi K3.1 Pro can equal Anthropic's Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US's most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among...",
-      "score": 2.5500000000000003,
-      "tags": [
-        "tech",
         "rss",
-        "guardian"
+        "sans"
       ]
     },
     {
-      "id": "hacker news:https://weightspacelabs.ai/theta/",
-      "title": "Theta - A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
+      "id": "hacker news:https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Wed, 09 Dec 2026 14:59:58 +0000",
+      "publishedAt": "Fri, 11 Dec 2026 02:39:54 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.5,
       "tags": [
@@ -121,13 +107,28 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=rss&amp;at_campaign=rss",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "id": "the guardian tech:https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "title": "Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Thu, 10 Dec 2026 09:28:31 GMT",
+      "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide 'security over service' LIVE: Australia cyber-attacks -latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks At least 15 Australian companies and one government department have now reported...",
+      "score": 2.25,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=rss&amp;at_campaign=rss",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Wed, 09 Dec 2026 17:45:48 GMT",
-      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "publishedAt": "Fri, 11 Dec 2026 05:24:33 GMT",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
       "score": 2.1500000000000004,
       "tags": [
         "tech",
@@ -135,12 +136,12 @@
       ]
     },
     {
-      "id": "hacker news:https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-code-inj-8zuterfw",
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "id": "hacker news:https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Thu, 10 Dec 2026 00:10:33 +0000",
+      "publishedAt": "Fri, 11 Dec 2026 05:00:21 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -151,13 +152,13 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
-      "title": "'Highly likely' Iran was behind cyber-attack on UK firm, says security minister",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+      "id": "the guardian tech:https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+      "title": "Labour party confirms its systems were hit by 'cyber incident'",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Wed, 09 Dec 2026 11:45:11 GMT",
-      "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against \"industrial devices\", the British government has confirmed. Dan Jarvis, the UK security minister, said it was \"highly...",
+      "publishedAt": "Thu, 10 Dec 2026 11:01:11 GMT",
+      "summary": "Incident comes as UK's National Cyber Security Centre warns organisations to take action over 'critical vulnerability' in a Microsoft service The Labour party has confirmed it was hit by a \"cyber incident\" that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that it was investigating a \"cyber...",
       "score": 2.25,
       "tags": [
         "tech",
@@ -166,14 +167,14 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/mazda-openai-automotive-design-astra",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "id": "openai news:https://openai.com/policies/au-privacy-information",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "score": 2.62,
+      "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "summary": "Learn what personal information OpenAI's computer programs may use to manage accounts and personalise services for Australian users.",
+      "score": 2.52,
       "tags": [
         "ai",
         "official",
@@ -189,7 +190,7 @@
       "topic": "ai",
       "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "score": 2.58,
+      "score": 2.33,
       "tags": [
         "ai",
         "official",
@@ -198,14 +199,14 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/phoebe-bridgers-david-byrne-and-james-blake-on-how-theyd-write-james-bond-theme-song-3978360",
-      "title": "Phoebe Bridgers, David Byrne and James Blake discuss how they'd approach writing next 'James Bond' theme",
-      "url": "https://www.nme.com/news/music/phoebe-bridgers-david-byrne-and-james-blake-on-how-theyd-write-james-bond-theme-song-3978360",
+      "id": "nme music news:https://www.nme.com/news/music/adam-lambert-on-possibility-of-more-queen-shows-i-would-love-to-3978466",
+      "title": "Adam Lambert on possibility of more Queen shows: \"There was no closure\"",
+      "url": "https://www.nme.com/news/music/adam-lambert-on-possibility-of-more-queen-shows-i-would-love-to-3978466",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Wed, 09 Dec 2026 15:48:53 +0000",
-      "summary": "The artists appeared in a roundtable chat together alongside Charli XCX, who said Bond bosses \"wouldn't ask\" her to pen a track for the film franchise The post Phoebe Bridgers, David Byrne and James Blake discuss how they'd approach writing next 'James Bond' theme appeared first on NME .",
-      "score": 1.93,
+      "publishedAt": "Thu, 10 Dec 2026 14:18:39 +0000",
+      "summary": "The frontman said there was \"never any discussion of, 'This is it'\" following the group's latest tour The post Adam Lambert on possibility of more Queen shows: \"There was no closure\" appeared first on NME .",
+      "score": 2.03,
       "tags": [
         "music",
         "news",
@@ -214,14 +215,14 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/",
-      "title": "Shy Occult / Laters EP",
-      "url": "https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/",
+      "title": "Concern and Simplicity Volume 1: Original Recordings, 1981-1986",
+      "url": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Wed, 09 Dec 2026 05:03:00 +0000",
-      "summary": "The UK producer's latest meditation on rave nostalgia stretches two tracks of ghostly breaks and crumbling 2-step grooves to epic, sprawling-some might say meandering-extremes.",
-      "score": 1.9,
+      "publishedAt": "Fri, 11 Dec 2026 05:02:00 +0000",
+      "summary": "A new archival release gathers pieces from the late Swiss pianist, a prolific but relatively unknown artist whose captivating music fuses 20th-century minimalism with homegrown spiritualism.",
+      "score": 1.9999999999999998,
       "tags": [
         "music",
         "reviews",
