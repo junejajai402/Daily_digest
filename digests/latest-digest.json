@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-12",
-  "builtAt": "2026-12-12T05:51:26.677Z",
-  "lastAttemptedAt": "2026-12-12T05:51:26.114Z",
+  "digestId": "2026-12-13",
+  "builtAt": "2026-12-14T03:45:22.193Z",
+  "lastAttemptedAt": "2026-12-14T03:45:21.850Z",
   "isStale": false,
   "counts": {
     "rawItems": 105,
-    "dedupedItems": 102,
+    "dedupedItems": 104,
     "digestItems": 15
   },
   "topicCounts": {
@@ -17,6 +17,21 @@
   },
   "sourceFailures": [],
   "items": [
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33618",
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "url": "https://isc.sans.edu/diary/rss/33618",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Sun, 13 Dec 2026 15:02:32 GMT",
+      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+      "score": 2.55,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
     {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
       "title": "Privacy Violations in LLMs",
@@ -32,29 +47,14 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33616",
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33616",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Fri, 11 Dec 2026 18:57:58 GMT",
-      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.",
-      "score": 2.45,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "title": "Character.ai Wants to Sell Its Personal Data",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-11T22:06:47Z",
-      "summary": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven't covered. Blog moderation policy.",
-      "score": 2.45,
+      "publishedAt": "2026-12-10T12:04:26Z",
+      "summary": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we've seen data as a valuable asset in a bankruptcy proceeding.",
+      "score": 2.3,
       "tags": [
         "security",
         "feed"
@@ -68,7 +68,7 @@
       "topic": "security",
       "publishedAt": "Thu, 10 Dec 2026 20:25:34 GMT",
       "summary": "UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch *sounds* more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this issue is already exploited. This is a new vulnerability with new CVE number CVE-2026-105519.",
-      "score": 2.4,
+      "score": 2.3,
       "tags": [
         "security",
         "rss",
@@ -76,40 +76,26 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "title": "AI's Cryptography Breakthroughs Present a Danger-and an Opportunity",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-10T12:04:26Z",
-      "summary": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we've seen data as a valuable asset in a bankruptcy proceeding.",
-      "score": 2.4,
+      "publishedAt": "2026-12-09T12:03:33Z",
+      "summary": "This essay originally appeared in The Guardian . It's been a crazy week for cryptography and AI. For those who aren't following the details, cryptography is the complex mathematics of modern secret codes. It's what lets us do email, banking and other transactions knowing our messages won't be intercepted in transit. Getting that math right underpins pretty...",
+      "score": 2.3,
       "tags": [
         "security",
         "feed"
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=rss&amp;at_campaign=rss",
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Sat, 12 Dec 2026 00:28:04 GMT",
-      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "score": 2.35,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "hacker news:https://eraofai.org/",
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "url": "https://eraofai.org/",
+      "id": "hacker news:https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sat, 12 Dec 2026 01:34:36 +0000",
+      "publishedAt": "Mon, 14 Dec 2026 01:37:28 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -127,20 +113,20 @@
       "topic": "tech",
       "publishedAt": "Fri, 11 Dec 2026 21:49:15 GMT",
       "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "score": 2.35,
+      "score": 2.1,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
-      "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 11 Dec 2026 01:56:36 GMT",
-      "summary": "Exclusive : Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket's online shopping services LIVE: Australia cyber-attacks -latest news and updates Australian attorney general's department hit by cyber-attack as Woolworths remains offline The cyber-attack that shut down Woolworths' online shopping was far more...",
+      "publishedAt": "Sat, 12 Dec 2026 11:22:22 GMT",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party...",
       "score": 2.1,
       "tags": [
         "tech",
@@ -149,12 +135,12 @@
       ]
     },
     {
-      "id": "hacker news:https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "title": "TensorFlow Enters Maintenance Mode",
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "id": "hacker news:https://gravitylinux.org/blog/m4-release/",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Fri, 11 Dec 2026 23:26:07 +0000",
+      "publishedAt": "Sun, 13 Dec 2026 19:39:58 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -165,13 +151,27 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/policies/au-privacy-information",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Fri, 11 Dec 2026 11:15:53 GMT",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "score": 2.1,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "openai news:https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "summary": "Learn what personal information OpenAI's computer programs may use to manage accounts and personalise services for Australian users.",
+      "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "summary": "We're introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "score": 2.37,
       "tags": [
         "ai",
@@ -188,28 +188,12 @@
       "topic": "ai",
       "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "score": 2.33,
+      "score": 2.23,
       "tags": [
         "ai",
         "official",
         "google",
         "rss"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/janet-jackson-says-justin-timberlake-was-treated-unfairly-super-bowl-controversy-3978628",
-      "title": "Janet Jackson says Justin Timberlake was \"treated very unfairly\" after Super Bowl controversy",
-      "url": "https://www.nme.com/news/music/janet-jackson-says-justin-timberlake-was-treated-unfairly-super-bowl-controversy-3978628",
-      "source": "NME Music News",
-      "topic": "music",
-      "publishedAt": "Fri, 11 Dec 2026 16:36:32 +0000",
-      "summary": "\"He didn't deserve that. Neither did I\" The post Janet Jackson says Justin Timberlake was \"treated very unfairly\" after Super Bowl controversy appeared first on NME .",
-      "score": 1.8299999999999998,
-      "tags": [
-        "music",
-        "news",
-        "rss",
-        "nme"
       ]
     },
     {
@@ -229,17 +213,33 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/",
-      "title": "Firewater (30th Anniversary Edition)",
-      "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/",
+      "title": "Concern and Simplicity Volume 1: Original Recordings, 1981-1986",
+      "url": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Sat, 12 Dec 2026 05:00:00 +0000",
-      "summary": "Full of dazzling guitarwork and murky barfly narratives, the Montana band's fourth album was the peak of a career-long exploration of indie rock sensibilities and old-school rock'n'roll debauchery.",
-      "score": 1.7999999999999998,
+      "publishedAt": "Fri, 11 Dec 2026 05:02:00 +0000",
+      "summary": "A new archival release gathers pieces from the late Swiss pianist, a prolific but relatively unknown artist whose captivating music fuses 20th-century minimalism with homegrown spiritualism.",
+      "score": 1.75,
       "tags": [
         "music",
         "reviews",
+        "rss",
+        "pitchfork"
+      ]
+    },
+    {
+      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "title": "Snakes & Ladders",
+      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "source": "Pitchfork Best New Albums",
+      "topic": "music",
+      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
+      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
+      "score": 1.7,
+      "tags": [
+        "music",
+        "albums",
         "rss",
         "pitchfork"
       ]
