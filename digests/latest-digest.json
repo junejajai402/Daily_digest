@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-15",
-  "builtAt": "2026-12-15T10:03:30.032Z",
-  "lastAttemptedAt": "2026-12-15T10:03:28.772Z",
+  "digestId": "2026-12-16",
+  "builtAt": "2026-12-16T05:55:43.490Z",
+  "lastAttemptedAt": "2026-12-16T05:55:42.928Z",
   "isStale": false,
   "counts": {
     "rawItems": 105,
@@ -18,13 +18,28 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "title": "Upcoming Speaking Engagements",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33628",
+      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33628",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Wed, 16 Dec 2026 00:11:40 GMT",
+      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "title": "AI Recovers Typing from Audio",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-14T17:10:06Z",
-      "summary": "This is a current list of where and when I am scheduled to speak: I'm speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
+      "publishedAt": "2026-12-15T12:04:33Z",
+      "summary": "Here's someone who asked GPT Astra 6.3 to recover typing from a video. This isn't new-we already know this is possible-but now it is easy and available to everyone.",
       "score": 2.55,
       "tags": [
         "security",
@@ -32,18 +47,32 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33622",
-      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
-      "url": "https://isc.sans.edu/diary/rss/33622",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33626",
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33626",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Mon, 14 Dec 2026 06:30:32 GMT",
-      "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
-      "score": 2.4,
+      "publishedAt": "Tue, 15 Dec 2026 13:33:19 GMT",
+      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
+      "score": 2.55,
       "tags": [
         "security",
         "rss",
         "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+      "title": "Upcoming Speaking Engagements",
+      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-14T17:10:06Z",
+      "summary": "This is a current list of where and when I am scheduled to speak: I'm speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
+      "score": 2.4,
+      "tags": [
+        "security",
+        "feed"
       ]
     },
     {
@@ -54,65 +83,21 @@
       "topic": "security",
       "publishedAt": "2026-12-14T12:05:32Z",
       "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method,...",
-      "score": 2.55,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33618",
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Sun, 13 Dec 2026 15:02:32 GMT",
-      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
       "score": 2.4,
       "tags": [
         "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "title": "Privacy Violations in LLMs",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-07T12:03:26Z",
-      "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted...",
-      "score": 2.5,
-      "tags": [
-        "security",
         "feed"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "title": "AI systems tasked with cyber-attacks can be distracted with video games, study finds",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 09:00:16 GMT",
-      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It's a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger,...",
-      "score": 2.35,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://simonwillison.net/2026/dec/13/astra-is-a-beast/",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "id": "hacker news:https://www.health100.com/phr_privacy_policy",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 00:41:50 +0000",
+      "publishedAt": "Tue, 15 Dec 2026 20:48:44 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
+      "score": 2.5,
       "tags": [
         "tech",
         "community",
@@ -121,27 +106,58 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=rss&amp;at_campaign=rss",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "title": "Even AI agents get distracted by video games, study finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Tue, 15 Dec 2026 09:00:16 GMT",
+      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It's a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger,...",
+      "score": 2.45,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=rss&amp;at_campaign=rss",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 10:02:26 GMT",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "score": 2.1500000000000004,
+      "publishedAt": "Tue, 15 Dec 2026 14:06:38 GMT",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "score": 2.25,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-      "title": "Did Russia really try to hack the UK's energy network, and how do we know?",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+      "id": "hacker news:https://github.com/lostfnm/hotd0g",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Tue, 15 Dec 2026 16:03:32 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.4,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Mon, 14 Dec 2026 15:35:35 GMT",
-      "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about 'geopolitical posturing' En route to the G20, Andy Burnham said it was almost certain that Russia's FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer - the \"first known offensive cyber-attack against Britain\" by the...",
+      "publishedAt": "Tue, 15 Dec 2026 11:11:55 GMT",
+      "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology's use in cyber-attacks and biological weapons UK politics live - latest updates Business live - latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain's defence. Amid rising...",
       "score": 2.25,
       "tags": [
         "tech",
@@ -150,27 +166,13 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 10:00:20 GMT",
-      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "openai news:https://openai.com/index/is-insurance-the-answer",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
+      "id": "openai news:https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "score": 2.52,
       "tags": [
         "ai",
@@ -180,14 +182,14 @@
       ]
     },
     {
-      "id": "google ai:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "id": "google ai:https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "source": "Google AI",
       "topic": "ai",
-      "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "score": 2.23,
+      "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here's what else our latest ATLAS data shows.",
+      "score": 2.48,
       "tags": [
         "ai",
         "official",
@@ -196,13 +198,13 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/bring-me-the-horizon-oli-sykes-says-rock-music-more-exciting-than-ever-3978828",
-      "title": "Bring Me The Horizon's Oli Sykes says rock music is \"more exciting and more alive than ever\"",
-      "url": "https://www.nme.com/news/music/bring-me-the-horizon-oli-sykes-says-rock-music-more-exciting-than-ever-3978828",
+      "id": "nme music news:https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961",
+      "title": "Emily Eavis speaks out on Glastonbury ticket prices being hiked up to £408",
+      "url": "https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Mon, 14 Dec 2026 17:07:36 +0000",
-      "summary": "He also said that his 2019 comments saying that the genre \"hasn't produced a legend in decades\" came because he was feeling \"disillusioned\" The post Bring Me The Horizon's Oli Sykes says rock music is \"more exciting and more alive than ever\" appeared first on NME .",
+      "publishedAt": "Tue, 15 Dec 2026 16:31:22 +0000",
+      "summary": "Many fans hit out at the price tag for the festival next summer with some calling it \"insane\" and \"not fair\". The post Emily Eavis speaks out on Glastonbury ticket prices being hiked up to £408 appeared first on NME .",
       "score": 1.8299999999999998,
       "tags": [
         "music",
@@ -228,13 +230,13 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/oklou-rob-in-waves-original-soundtrack/",
-      "title": "In Waves (Original Soundtrack)",
-      "url": "https://pitchfork.com/reviews/albums/oklou-rob-in-waves-original-soundtrack/",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
+      "title": "NITROUS",
+      "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Tue, 15 Dec 2026 05:02:00 +0000",
-      "summary": "The French pop musicians collaborate on a soft and empathetic score for the new animated film, a heartbreaking surfers' love story based on illustrator AJ Dungo's memoir.",
+      "publishedAt": "Wed, 16 Dec 2026 05:02:00 +0000",
+      "summary": "The monocultural rap star knows how to make his albums feel like an event, but the music itself barely leaves an impression.",
       "score": 1.7999999999999998,
       "tags": [
         "music",
