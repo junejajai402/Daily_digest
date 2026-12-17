@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-16",
-  "builtAt": "2026-12-16T05:55:43.490Z",
-  "lastAttemptedAt": "2026-12-16T05:55:42.928Z",
+  "digestId": "2026-12-17",
+  "builtAt": "2026-12-17T17:54:36.664Z",
+  "lastAttemptedAt": "2026-12-17T17:54:36.138Z",
   "isStale": false,
   "counts": {
-    "rawItems": 105,
+    "rawItems": 104,
     "dedupedItems": 103,
     "digestItems": 15
   },
@@ -18,14 +18,57 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33628",
-      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33628",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "title": "New Cryptanalytic Results Against ECC",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-17T12:06:35Z",
+      "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek's comments : If this holds this is a huge result. The constant factor in Zhang's attack from yesterday was sqrt(12), and at that...",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33596",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Wed, 16 Dec 2026 00:11:40 GMT",
-      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+      "publishedAt": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
       "score": 2.65,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "title": "Hacking the Law",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-16T12:03:36Z",
+      "summary": "In 2021 I first wrote about AIs finding loopholes-vulnerabilities and exploits-in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don't think of it as AIs automatically finding tax...",
+      "score": 2.4,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33632",
+      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33632",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Wed, 16 Dec 2026 15:38:20 GMT",
+      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
+      "score": 2.4,
       "tags": [
         "security",
         "rss",
@@ -40,64 +83,36 @@
       "topic": "security",
       "publishedAt": "2026-12-15T12:04:33Z",
       "summary": "Here's someone who asked GPT Astra 6.3 to recover typing from a video. This isn't new-we already know this is possible-but now it is easy and available to everyone.",
-      "score": 2.55,
+      "score": 2.4,
       "tags": [
         "security",
         "feed"
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33626",
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Tue, 15 Dec 2026 13:33:19 GMT",
-      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
-      "score": 2.55,
+      "id": "the guardian tech:https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "title": "HSBC prevents AI agents from accessing customer accounts",
+      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Thu, 17 Dec 2026 13:33:05 GMT",
+      "summary": "Lender says autonomous assistants could 'go astray' and banking needs 'safe route' before it fully embraces technology HSBC is preventing AI agents from accessing its customers' accounts after warning that autonomous assistants could \"go astray\". The leading British bank, which has 41 million global customers, said banking needed a \"safe route\" for agents...",
+      "score": 2.35,
       "tags": [
-        "security",
+        "tech",
         "rss",
-        "sans"
+        "guardian"
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "title": "Upcoming Speaking Engagements",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-14T17:10:06Z",
-      "summary": "This is a current list of where and when I am scheduled to speak: I'm speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
-      "score": 2.4,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "title": "AI Solves J.O. Mauborgone's 1915 Cipher",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-14T12:05:32Z",
-      "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method,...",
-      "score": 2.4,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "hacker news:https://www.health100.com/phr_privacy_policy",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
+      "id": "hacker news:https://news.ycombinator.com/item?id=50936177",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 20:48:44 +0000",
+      "publishedAt": "Thu, 17 Dec 2026 14:24:41 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.5,
+      "score": 2.3000000000000003,
       "tags": [
         "tech",
         "community",
@@ -106,28 +121,13 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "title": "Even AI agents get distracted by video games, study finds",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 09:00:16 GMT",
-      "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It's a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or Frogger,...",
-      "score": 2.45,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=rss&amp;at_campaign=rss",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 14:06:38 GMT",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "publishedAt": "Thu, 17 Dec 2026 01:19:32 GMT",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "score": 2.25,
       "tags": [
         "tech",
@@ -135,29 +135,13 @@
       ]
     },
     {
-      "id": "hacker news:https://github.com/lostfnm/hotd0g",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 16:03:32 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.4,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+      "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Tue, 15 Dec 2026 11:11:55 GMT",
-      "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology's use in cyber-attacks and biological weapons UK politics live - latest updates Business live - latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain's defence. Amid rising...",
+      "publishedAt": "Wed, 16 Dec 2026 19:09:31 GMT",
+      "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US's main trade regulator, which accused the company of violating laws protecting children's privacy with its products meant for schools. As part of the agreement with the US...",
       "score": 2.25,
       "tags": [
         "tech",
@@ -166,30 +150,30 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI News",
-      "topic": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "score": 2.52,
+      "id": "hacker news:https://news.ycombinator.com/item?id=50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Wed, 16 Dec 2026 23:44:46 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.2,
       "tags": [
-        "ai",
-        "official",
-        "openai",
-        "rss"
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
       ]
     },
     {
-      "id": "google ai:https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "id": "google ai:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI",
       "topic": "ai",
-      "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here's what else our latest ATLAS data shows.",
-      "score": 2.48,
+      "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "score": 2.5300000000000002,
       "tags": [
         "ai",
         "official",
@@ -198,19 +182,51 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961",
-      "title": "Emily Eavis speaks out on Glastonbury ticket prices being hiked up to £408",
-      "url": "https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961",
+      "id": "openai news:https://openai.com/index/global-post-election-report",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "topic": "ai",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "score": 2.4200000000000004,
+      "tags": [
+        "ai",
+        "official",
+        "openai",
+        "rss"
+      ]
+    },
+    {
+      "id": "nme music news:https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
+      "title": "Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes",
+      "url": "https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Tue, 15 Dec 2026 16:31:22 +0000",
-      "summary": "Many fans hit out at the price tag for the festival next summer with some calling it \"insane\" and \"not fair\". The post Emily Eavis speaks out on Glastonbury ticket prices being hiked up to £408 appeared first on NME .",
-      "score": 1.8299999999999998,
+      "publishedAt": "Thu, 17 Dec 2026 17:04:04 +0000",
+      "summary": "Her legal team claimed she tried to get Samsung to cease and desist, but was given a \"dismissive and callous\" refusal The post Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes appeared first on NME .",
+      "score": 1.93,
       "tags": [
         "music",
         "news",
         "rss",
         "nme"
+      ]
+    },
+    {
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/ween-boognish-provides/",
+      "title": "Boognish Provides",
+      "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
+      "source": "Pitchfork Album Reviews",
+      "topic": "music",
+      "publishedAt": "Thu, 17 Dec 2026 05:02:00 +0000",
+      "summary": "Ween continue a year of archival releases with a live compilation from the Chocolate & Cheese tour. This 2xLP selection showcases their striking musicianship and uncanny pop sensibilities.",
+      "score": 1.9,
+      "tags": [
+        "music",
+        "reviews",
+        "rss",
+        "pitchfork"
       ]
     },
     {
@@ -227,22 +243,6 @@
         "news",
         "rss",
         "npr"
-      ]
-    },
-    {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
-      "title": "NITROUS",
-      "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
-      "source": "Pitchfork Album Reviews",
-      "topic": "music",
-      "publishedAt": "Wed, 16 Dec 2026 05:02:00 +0000",
-      "summary": "The monocultural rap star knows how to make his albums feel like an event, but the music itself barely leaves an impression.",
-      "score": 1.7999999999999998,
-      "tags": [
-        "music",
-        "reviews",
-        "rss",
-        "pitchfork"
       ]
     }
   ]
