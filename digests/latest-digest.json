@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-17",
-  "builtAt": "2026-12-17T17:54:36.664Z",
-  "lastAttemptedAt": "2026-12-17T17:54:36.138Z",
+  "digestId": "2026-12-18",
+  "builtAt": "2026-12-18T17:42:27.351Z",
+  "lastAttemptedAt": "2026-12-18T17:42:26.875Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
@@ -18,13 +18,13 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "title": "New Cryptanalytic Results Against ECC",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "title": "AI Used to Recover Shredded Documents",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-17T12:06:35Z",
-      "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek's comments : If this holds this is a huge result. The constant factor in Zhang's attack from yesterday was sqrt(12), and at that...",
+      "publishedAt": "2026-12-18T12:02:07Z",
+      "summary": "This technology isn't new, but now it's commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that...",
       "score": 2.65,
       "tags": [
         "security",
@@ -39,7 +39,7 @@
       "topic": "security",
       "publishedAt": "Thu, 17 Dec 2026 11:41:08 GMT",
       "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-      "score": 2.65,
+      "score": 2.4,
       "tags": [
         "security",
         "rss",
@@ -47,14 +47,14 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "title": "Hacking the Law",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "title": "New Cryptanalytic Results Against ECC",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-16T12:03:36Z",
-      "summary": "In 2021 I first wrote about AIs finding loopholes-vulnerabilities and exploits-in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don't think of it as AIs automatically finding tax...",
-      "score": 2.4,
+      "publishedAt": "2026-12-17T19:07:22Z",
+      "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek's comments : If this holds this is a huge result. The constant factor in Zhang's attack from yesterday was sqrt(12), and at that...",
+      "score": 2.55,
       "tags": [
         "security",
         "feed"
@@ -76,13 +76,13 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "title": "AI Recovers Typing from Audio",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "title": "Hacking the Law",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-15T12:04:33Z",
-      "summary": "Here's someone who asked GPT Astra 6.3 to recover typing from a video. This isn't new-we already know this is possible-but now it is easy and available to everyone.",
+      "publishedAt": "2026-12-16T12:03:36Z",
+      "summary": "In 2021 I first wrote about AIs finding loopholes-vulnerabilities and exploits-in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don't think of it as AIs automatically finding tax...",
       "score": 2.4,
       "tags": [
         "security",
@@ -90,13 +90,13 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-      "title": "HSBC prevents AI agents from accessing customer accounts",
-      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "title": "Doctors fear AI could hurt patients, but they're still training it",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Thu, 17 Dec 2026 13:33:05 GMT",
-      "summary": "Lender says autonomous assistants could 'go astray' and banking needs 'safe route' before it fully embraces technology HSBC is preventing AI agents from accessing its customers' accounts after warning that autonomous assistants could \"go astray\". The leading British bank, which has 41 million global customers, said banking needed a \"safe route\" for agents...",
+      "publishedAt": "Fri, 18 Dec 2026 12:51:48 GMT",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has...",
       "score": 2.35,
       "tags": [
         "tech",
@@ -105,12 +105,12 @@
       ]
     },
     {
-      "id": "hacker news:https://news.ycombinator.com/item?id=50936177",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
+      "id": "hacker news:https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Thu, 17 Dec 2026 14:24:41 +0000",
+      "publishedAt": "Fri, 18 Dec 2026 08:44:07 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -121,48 +121,46 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=rss&amp;at_campaign=rss",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=rss&amp;at_campaign=rss",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Thu, 17 Dec 2026 01:19:32 GMT",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "score": 2.25,
+      "publishedAt": "Fri, 18 Dec 2026 15:20:54 GMT",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "score": 2.1500000000000004,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-      "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=rss&amp;at_campaign=rss",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Fri, 18 Dec 2026 14:00:56 GMT",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "score": 2.1500000000000004,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Wed, 16 Dec 2026 19:09:31 GMT",
-      "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US's main trade regulator, which accused the company of violating laws protecting children's privacy with its products meant for schools. As part of the agreement with the US...",
-      "score": 2.25,
+      "publishedAt": "Fri, 18 Dec 2026 08:22:11 GMT",
+      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you're caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people's personal information, the national data watchdog has revealed, with 2026 looking set to be the...",
+      "score": 2.1500000000000004,
       "tags": [
         "tech",
         "rss",
         "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://news.ycombinator.com/item?id=50927980",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Wed, 16 Dec 2026 23:44:46 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.2,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
       ]
     },
     {
@@ -182,13 +180,13 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/global-post-election-report",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
+      "id": "openai news:https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "score": 2.4200000000000004,
       "tags": [
         "ai",
@@ -198,35 +196,19 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
-      "title": "Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes",
-      "url": "https://www.nme.com/news/music/dua-lipa-allowed-to-sue-samsung-unauthorised-photo-millions-tv-boxes-3979215",
+      "id": "nme music news:https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
+      "title": "Axl Rose explains viral altercation with fan, saying a \"physical boundary was crossed\"",
+      "url": "https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Thu, 17 Dec 2026 17:04:04 +0000",
-      "summary": "Her legal team claimed she tried to get Samsung to cease and desist, but was given a \"dismissive and callous\" refusal The post Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes appeared first on NME .",
+      "publishedAt": "Fri, 18 Dec 2026 15:38:00 +0000",
+      "summary": "The incident occurred outside a hotel in Sydney, where Guns N' Roses performed earlier this week The post Axl Rose explains viral altercation with fan, saying a \"physical boundary was crossed\" appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
         "news",
         "rss",
         "nme"
-      ]
-    },
-    {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/ween-boognish-provides/",
-      "title": "Boognish Provides",
-      "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
-      "source": "Pitchfork Album Reviews",
-      "topic": "music",
-      "publishedAt": "Thu, 17 Dec 2026 05:02:00 +0000",
-      "summary": "Ween continue a year of archival releases with a live compilation from the Chocolate & Cheese tour. This 2xLP selection showcases their striking musicianship and uncanny pop sensibilities.",
-      "score": 1.9,
-      "tags": [
-        "music",
-        "reviews",
-        "rss",
-        "pitchfork"
       ]
     },
     {
@@ -243,6 +225,22 @@
         "news",
         "rss",
         "npr"
+      ]
+    },
+    {
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/ween-boognish-provides/",
+      "title": "Boognish Provides",
+      "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
+      "source": "Pitchfork Album Reviews",
+      "topic": "music",
+      "publishedAt": "Thu, 17 Dec 2026 05:02:00 +0000",
+      "summary": "Ween continue a year of archival releases with a live compilation from the Chocolate & Cheese tour. This 2xLP selection showcases their striking musicianship and uncanny pop sensibilities.",
+      "score": 1.75,
+      "tags": [
+        "music",
+        "reviews",
+        "rss",
+        "pitchfork"
       ]
     }
   ]
