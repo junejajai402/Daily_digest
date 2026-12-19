@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-18",
-  "builtAt": "2026-12-18T17:42:27.351Z",
-  "lastAttemptedAt": "2026-12-18T17:42:26.875Z",
+  "digestId": "2026-12-19",
+  "builtAt": "2026-12-19T17:01:10.950Z",
+  "lastAttemptedAt": "2026-12-19T17:01:10.377Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
-    "dedupedItems": 103,
+    "dedupedItems": 104,
     "digestItems": 15
   },
   "topicCounts": {
@@ -25,7 +25,7 @@
       "topic": "security",
       "publishedAt": "2026-12-18T12:02:07Z",
       "summary": "This technology isn't new, but now it's commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that...",
-      "score": 2.65,
+      "score": 2.4,
       "tags": [
         "security",
         "feed"
@@ -54,7 +54,7 @@
       "topic": "security",
       "publishedAt": "2026-12-17T19:07:22Z",
       "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek's comments : If this holds this is a huge result. The constant factor in Zhang's attack from yesterday was sqrt(12), and at that...",
-      "score": 2.55,
+      "score": 2.4,
       "tags": [
         "security",
         "feed"
@@ -68,7 +68,7 @@
       "topic": "security",
       "publishedAt": "Wed, 16 Dec 2026 15:38:20 GMT",
       "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-      "score": 2.4,
+      "score": 2.3,
       "tags": [
         "security",
         "rss",
@@ -76,27 +76,27 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "title": "Hacking the Law",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "title": "Friday Squid Blogging: Two Hours of Squid",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-16T12:03:36Z",
-      "summary": "In 2021 I first wrote about AIs finding loopholes-vulnerabilities and exploits-in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don't think of it as AIs automatically finding tax...",
-      "score": 2.4,
+      "publishedAt": "2026-12-18T22:04:32Z",
+      "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you're doing. One comment: \"42:59 Slight traffic accident results in ink explosion and zoomies.\" As usual, you can also use this squid post to talk about the security stories in the news that I haven't covered. Blog moderation policy.",
+      "score": 2.35,
       "tags": [
         "security",
         "feed"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-      "title": "Doctors fear AI could hurt patients, but they're still training it",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 18 Dec 2026 12:51:48 GMT",
-      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has...",
+      "publishedAt": "Sat, 19 Dec 2026 14:00:38 GMT",
+      "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian...",
       "score": 2.35,
       "tags": [
         "tech",
@@ -105,12 +105,12 @@
       ]
     },
     {
-      "id": "hacker news:https://hamel.dev/blog/posts/benchmarks/",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "id": "hacker news:https://news.ycombinator.com/item?id=50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Fri, 18 Dec 2026 08:44:07 +0000",
+      "publishedAt": "Sat, 19 Dec 2026 08:04:59 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -121,17 +121,19 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
+      "id": "hacker news:https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Fri, 18 Dec 2026 15:20:54 GMT",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "score": 2.1500000000000004,
+      "publishedAt": "Sat, 19 Dec 2026 13:39:22 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
       "tags": [
         "tech",
-        "rss"
+        "community",
+        "rss",
+        "hacker-news"
       ]
     },
     {
@@ -140,23 +142,23 @@
       "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Fri, 18 Dec 2026 14:00:56 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 18:08:57 GMT",
       "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "score": 2.1500000000000004,
+      "score": 2.0500000000000003,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "title": "Doctors fear AI could hurt patients, but they're still training it",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 18 Dec 2026 08:22:11 GMT",
-      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you're caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people's personal information, the national data watchdog has revealed, with 2026 looking set to be the...",
-      "score": 2.1500000000000004,
+      "publishedAt": "Fri, 18 Dec 2026 12:51:48 GMT",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has...",
+      "score": 2.1,
       "tags": [
         "tech",
         "rss",
@@ -171,7 +173,7 @@
       "topic": "ai",
       "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "score": 2.5300000000000002,
+      "score": 2.43,
       "tags": [
         "ai",
         "official",
@@ -180,35 +182,19 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/how-we-built-intelligent-ui",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "id": "openai news:https://openai.com/index/faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "score": 2.4200000000000004,
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "score": 2.37,
       "tags": [
         "ai",
         "official",
         "openai",
         "rss"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
-      "title": "Axl Rose explains viral altercation with fan, saying a \"physical boundary was crossed\"",
-      "url": "https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
-      "source": "NME Music News",
-      "topic": "music",
-      "publishedAt": "Fri, 18 Dec 2026 15:38:00 +0000",
-      "summary": "The incident occurred outside a hotel in Sydney, where Guns N' Roses performed earlier this week The post Axl Rose explains viral altercation with fan, saying a \"physical boundary was crossed\" appeared first on NME .",
-      "score": 1.93,
-      "tags": [
-        "music",
-        "news",
-        "rss",
-        "nme"
       ]
     },
     {
@@ -241,6 +227,22 @@
         "reviews",
         "rss",
         "pitchfork"
+      ]
+    },
+    {
+      "id": "nme music news:https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+      "title": "Andy King talks plans for Fyre Festival 2.0 and going the \"extra mile\" for Evian water",
+      "url": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
+      "source": "NME Music News",
+      "topic": "music",
+      "publishedAt": "Sat, 19 Dec 2026 11:38:56 +0000",
+      "summary": "The event producer has teased the return of artists from the original line-up - and the infamous cheese sandwich The post Andy King talks plans for Fyre Festival 2.0 and going the \"extra mile\" for Evian water appeared first on NME .",
+      "score": 1.73,
+      "tags": [
+        "music",
+        "news",
+        "rss",
+        "nme"
       ]
     }
   ]
