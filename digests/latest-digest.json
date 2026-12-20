@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-19",
-  "builtAt": "2026-12-19T17:01:10.950Z",
-  "lastAttemptedAt": "2026-12-19T17:01:10.377Z",
+  "digestId": "2026-12-20",
+  "builtAt": "2026-12-20T17:19:01.285Z",
+  "lastAttemptedAt": "2026-12-20T17:19:00.693Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
@@ -39,7 +39,7 @@
       "topic": "security",
       "publishedAt": "Thu, 17 Dec 2026 11:41:08 GMT",
       "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-      "score": 2.4,
+      "score": 2.3,
       "tags": [
         "security",
         "rss",
@@ -76,27 +76,27 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "title": "Hacking the Law",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-18T22:04:32Z",
-      "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you're doing. One comment: \"42:59 Slight traffic accident results in ink explosion and zoomies.\" As usual, you can also use this squid post to talk about the security stories in the news that I haven't covered. Blog moderation policy.",
-      "score": 2.35,
+      "publishedAt": "2026-12-16T12:03:36Z",
+      "summary": "In 2021 I first wrote about AIs finding loopholes-vulnerabilities and exploits-in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don't think of it as AIs automatically finding tax...",
+      "score": 2.3,
       "tags": [
         "security",
         "feed"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "id": "the guardian tech:https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "title": "As AI upends cybersecurity, 'bug bounty' hunters navigate a rapidly changing industry",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Sat, 19 Dec 2026 14:00:38 GMT",
-      "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian...",
+      "publishedAt": "Sun, 20 Dec 2026 14:00:07 GMT",
+      "summary": "'Software maintainers' worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible - but, in the end, nonsense. In...",
       "score": 2.35,
       "tags": [
         "tech",
@@ -105,12 +105,12 @@
       ]
     },
     {
-      "id": "hacker news:https://news.ycombinator.com/item?id=50962809",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
+      "id": "hacker news:https://www.uab.edu/medicine/cinl/images/kfriston_freeenergy_braintheory.pdf",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sat, 19 Dec 2026 08:04:59 +0000",
+      "publishedAt": "Sun, 20 Dec 2026 15:23:44 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -121,29 +121,13 @@
       ]
     },
     {
-      "id": "hacker news:https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Sat, 19 Dec 2026 13:39:22 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=rss&amp;at_campaign=rss",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=rss&amp;at_campaign=rss",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Fri, 18 Dec 2026 18:08:57 GMT",
-      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "publishedAt": "Sun, 20 Dec 2026 00:40:33 GMT",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "score": 2.0500000000000003,
       "tags": [
         "tech",
@@ -151,18 +135,34 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-      "title": "Doctors fear AI could hurt patients, but they're still training it",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "title": "How long can organisations keep your data, and should you be concerned?",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 18 Dec 2026 12:51:48 GMT",
-      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has...",
-      "score": 2.1,
+      "publishedAt": "Sun, 20 Dec 2026 12:00:05 GMT",
+      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their...",
+      "score": 2.1500000000000004,
       "tags": [
         "tech",
         "rss",
         "guardian"
+      ]
+    },
+    {
+      "id": "hacker news:https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Sun, 20 Dec 2026 16:41:00 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.1,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
       ]
     },
     {
@@ -198,6 +198,22 @@
       ]
     },
     {
+      "id": "nme music news:https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
+      "title": "Martin Shkreli's lawyers reportedly want out of Wu-Tang Clan 'Once Upon A Time In Shaolin' lawsuit due to unpaid bills",
+      "url": "https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
+      "source": "NME Music News",
+      "topic": "music",
+      "publishedAt": "Sun, 20 Dec 2026 09:43:18 +0000",
+      "summary": "The former pharmaceutical executive is said to be seeking new legal representation in the dispute over the one-of-a-kind album The post Martin Shkreli's lawyers reportedly want out of Wu-Tang Clan 'Once Upon A Time In Shaolin' lawsuit due to unpaid bills appeared first on NME .",
+      "score": 1.93,
+      "tags": [
+        "music",
+        "news",
+        "rss",
+        "nme"
+      ]
+    },
+    {
       "id": "npr music news:https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
       "title": "The economics of podcasting and NPR+",
       "url": "https://www.npr.org/2026/11/27/nx-s1-6053171/the-economics-of-podcasting-and-npr",
@@ -214,35 +230,19 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/ween-boognish-provides/",
-      "title": "Boognish Provides",
-      "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
-      "source": "Pitchfork Album Reviews",
+      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "title": "Snakes & Ladders",
+      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "source": "Pitchfork Best New Albums",
       "topic": "music",
-      "publishedAt": "Thu, 17 Dec 2026 05:02:00 +0000",
-      "summary": "Ween continue a year of archival releases with a live compilation from the Chocolate & Cheese tour. This 2xLP selection showcases their striking musicianship and uncanny pop sensibilities.",
-      "score": 1.75,
+      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
+      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
+      "score": 1.7,
       "tags": [
         "music",
-        "reviews",
+        "albums",
         "rss",
         "pitchfork"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
-      "title": "Andy King talks plans for Fyre Festival 2.0 and going the \"extra mile\" for Evian water",
-      "url": "https://www.nme.com/news/music/andy-king-talks-plans-fyre-festival-2-0-going-extra-mile-evian-water-3979395",
-      "source": "NME Music News",
-      "topic": "music",
-      "publishedAt": "Sat, 19 Dec 2026 11:38:56 +0000",
-      "summary": "The event producer has teased the return of artists from the original line-up - and the infamous cheese sandwich The post Andy King talks plans for Fyre Festival 2.0 and going the \"extra mile\" for Evian water appeared first on NME .",
-      "score": 1.73,
-      "tags": [
-        "music",
-        "news",
-        "rss",
-        "nme"
       ]
     }
   ]
