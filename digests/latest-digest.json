@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-20",
-  "builtAt": "2026-12-20T17:19:01.285Z",
-  "lastAttemptedAt": "2026-12-20T17:19:00.693Z",
+  "digestId": "2026-12-21",
+  "builtAt": "2026-12-21T21:02:36.194Z",
+  "lastAttemptedAt": "2026-12-21T21:02:35.633Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
-    "dedupedItems": 104,
+    "dedupedItems": 102,
     "digestItems": 15
   },
   "topicCounts": {
@@ -18,6 +18,35 @@
   "sourceFailures": [],
   "items": [
     {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-21T12:02:15Z",
+      "summary": "Of course Meta is spying on your conversations with its AI models-how could they resist? Now they've made it official, with something called \" interests \": We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta's other apps, including Instagram and Facebook. This will help personalize your experience and...",
+      "score": 2.85,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33644",
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33644",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Mon, 21 Dec 2026 12:07:47 GMT",
+      "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "title": "AI Used to Recover Shredded Documents",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
@@ -25,7 +54,7 @@
       "topic": "security",
       "publishedAt": "2026-12-18T12:02:07Z",
       "summary": "This technology isn't new, but now it's commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that...",
-      "score": 2.4,
+      "score": 2.3,
       "tags": [
         "security",
         "feed"
@@ -54,35 +83,6 @@
       "topic": "security",
       "publishedAt": "2026-12-17T19:07:22Z",
       "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek's comments : If this holds this is a huge result. The constant factor in Zhang's attack from yesterday was sqrt(12), and at that...",
-      "score": 2.4,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33632",
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Wed, 16 Dec 2026 15:38:20 GMT",
-      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "title": "Hacking the Law",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-16T12:03:36Z",
-      "summary": "In 2021 I first wrote about AIs finding loopholes-vulnerabilities and exploits-in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don't think of it as AIs automatically finding tax...",
       "score": 2.3,
       "tags": [
         "security",
@@ -90,13 +90,27 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-      "title": "As AI upends cybersecurity, 'bug bounty' hunters navigate a rapidly changing industry",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Mon, 21 Dec 2026 20:46:23 GMT",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "score": 2.35,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "title": "OpenAI shuts down test model after it creates 'daughter', holds group wedding and starts writing poetry",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Sun, 20 Dec 2026 14:00:07 GMT",
-      "summary": "'Software maintainers' worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible - but, in the end, nonsense. In...",
+      "publishedAt": "Mon, 21 Dec 2026 12:35:50 GMT",
+      "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group \"wedding\". The strange communal behaviour by...",
       "score": 2.35,
       "tags": [
         "tech",
@@ -105,12 +119,12 @@
       ]
     },
     {
-      "id": "hacker news:https://www.uab.edu/medicine/cinl/images/kfriston_freeenergy_braintheory.pdf",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "id": "hacker news:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sun, 20 Dec 2026 15:23:44 +0000",
+      "publishedAt": "Mon, 21 Dec 2026 19:10:16 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -121,28 +135,14 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=rss&amp;at_campaign=rss",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Sun, 20 Dec 2026 00:40:33 GMT",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "score": 2.0500000000000003,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-      "title": "How long can organisations keep your data, and should you be concerned?",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "title": "'Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Sun, 20 Dec 2026 12:00:05 GMT",
-      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their...",
-      "score": 2.1500000000000004,
+      "publishedAt": "Sat, 19 Dec 2026 17:00:41 GMT",
+      "summary": "Organisations face a 'very rough year' due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms \"maxed out\", according to professionals, with one industry executive warning of a \"very rough year\" ahead for companies and organisations. Cybersecurity companies...",
+      "score": 2.1,
       "tags": [
         "tech",
         "rss",
@@ -150,12 +150,12 @@
       ]
     },
     {
-      "id": "hacker news:https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "title": "It's already too late",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "id": "hacker news:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sun, 20 Dec 2026 16:41:00 +0000",
+      "publishedAt": "Mon, 21 Dec 2026 19:36:02 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.1,
       "tags": [
@@ -163,6 +163,22 @@
         "community",
         "rss",
         "hacker-news"
+      ]
+    },
+    {
+      "id": "openai news:https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "topic": "ai",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI's newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "score": 2.72,
+      "tags": [
+        "ai",
+        "official",
+        "openai",
+        "rss"
       ]
     },
     {
@@ -182,29 +198,13 @@
       ]
     },
     {
-      "id": "openai news:https://openai.com/index/faster-inference-with-etched",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI News",
-      "topic": "ai",
-      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "score": 2.37,
-      "tags": [
-        "ai",
-        "official",
-        "openai",
-        "rss"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
-      "title": "Martin Shkreli's lawyers reportedly want out of Wu-Tang Clan 'Once Upon A Time In Shaolin' lawsuit due to unpaid bills",
-      "url": "https://www.nme.com/news/music/martin-shkreli-lawyers-want-out-wu-tang-shaolin-lawsuit-unpaid-bills-3979406",
+      "id": "nme music news:https://www.nme.com/news/music/lily-allen-admits-she-has-no-desire-to-be-bigger-as-she-reflects-on-wild-ride-of-west-end-girl-3979499",
+      "title": "Lily Allen admits she has no desire \"to be bigger\" as she reflects on \"wild ride\" of 'West End Girl'",
+      "url": "https://www.nme.com/news/music/lily-allen-admits-she-has-no-desire-to-be-bigger-as-she-reflects-on-wild-ride-of-west-end-girl-3979499",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Sun, 20 Dec 2026 09:43:18 +0000",
-      "summary": "The former pharmaceutical executive is said to be seeking new legal representation in the dispute over the one-of-a-kind album The post Martin Shkreli's lawyers reportedly want out of Wu-Tang Clan 'Once Upon A Time In Shaolin' lawsuit due to unpaid bills appeared first on NME .",
+      "publishedAt": "Mon, 21 Dec 2026 14:18:12 +0000",
+      "summary": "The singer said using social media to promote her work made her \"feel like a drug dealer\", as she teased her \"next era\" The post Lily Allen admits she has no desire \"to be bigger\" as she reflects on \"wild ride\" of 'West End Girl' appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
