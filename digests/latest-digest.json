@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-21",
-  "builtAt": "2026-12-21T21:02:36.194Z",
-  "lastAttemptedAt": "2026-12-21T21:02:35.633Z",
+  "digestId": "2026-12-22",
+  "builtAt": "2026-12-22T19:17:25.887Z",
+  "lastAttemptedAt": "2026-12-22T19:17:25.359Z",
   "isStale": false,
   "counts": {
-    "rawItems": 104,
-    "dedupedItems": 102,
+    "rawItems": 103,
+    "dedupedItems": 103,
     "digestItems": 15
   },
   "topicCounts": {
@@ -25,10 +25,25 @@
       "topic": "security",
       "publishedAt": "2026-12-21T12:02:15Z",
       "summary": "Of course Meta is spying on your conversations with its AI models-how could they resist? Now they've made it official, with something called \" interests \": We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta's other apps, including Instagram and Facebook. This will help personalize your experience and...",
-      "score": 2.85,
+      "score": 2.6,
       "tags": [
         "security",
         "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33648",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Tue, 22 Dec 2026 06:48:16 GMT",
+      "summary": "Being based in Belgium, I'm directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more...",
+      "score": 2.55,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
       ]
     },
     {
@@ -39,7 +54,7 @@
       "topic": "security",
       "publishedAt": "Mon, 21 Dec 2026 12:07:47 GMT",
       "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-      "score": 2.65,
+      "score": 2.4,
       "tags": [
         "security",
         "rss",
@@ -61,21 +76,6 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33596",
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Thu, 17 Dec 2026 11:41:08 GMT",
-      "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
       "title": "New Cryptanalytic Results Against ECC",
       "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
@@ -90,27 +90,13 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=rss&amp;at_campaign=rss",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Mon, 21 Dec 2026 20:46:23 GMT",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-      "score": 2.35,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-      "title": "OpenAI shuts down test model after it creates 'daughter', holds group wedding and starts writing poetry",
-      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Mon, 21 Dec 2026 12:35:50 GMT",
-      "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group \"wedding\". The strange communal behaviour by...",
+      "publishedAt": "Tue, 22 Dec 2026 11:00:03 GMT",
+      "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row.",
       "score": 2.35,
       "tags": [
         "tech",
@@ -119,12 +105,12 @@
       ]
     },
     {
-      "id": "hacker news:https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "id": "hacker news:https://mistral.ai/news/mistral-discovery/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Mon, 21 Dec 2026 19:10:16 +0000",
+      "publishedAt": "Tue, 22 Dec 2026 15:58:09 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -135,14 +121,42 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "title": "'Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=rss&amp;at_campaign=rss",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Mon, 21 Dec 2026 22:46:57 GMT",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "score": 2.25,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Mon, 21 Dec 2026 20:46:23 GMT",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "score": 2.25,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+      "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Sat, 19 Dec 2026 17:00:41 GMT",
-      "summary": "Organisations face a 'very rough year' due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms \"maxed out\", according to professionals, with one industry executive warning of a \"very rough year\" ahead for companies and organisations. Cybersecurity companies...",
-      "score": 2.1,
+      "publishedAt": "Tue, 22 Dec 2026 08:35:26 GMT",
+      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a 'threat actor' in 2023 How long can organisations keep your data, and should you be concerned? The UK's tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a \"high risk\" vulnerability in the system. Millions of...",
+      "score": 2.1500000000000004,
       "tags": [
         "tech",
         "rss",
@@ -150,30 +164,14 @@
       ]
     },
     {
-      "id": "hacker news:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Mon, 21 Dec 2026 19:36:02 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.1,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "openai news:https://openai.com/index/introducing-gpt-6-2-cyber",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "id": "openai news:https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI's newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "score": 2.72,
+      "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "score": 2.62,
       "tags": [
         "ai",
         "official",
@@ -198,13 +196,29 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/lily-allen-admits-she-has-no-desire-to-be-bigger-as-she-reflects-on-wild-ride-of-west-end-girl-3979499",
-      "title": "Lily Allen admits she has no desire \"to be bigger\" as she reflects on \"wild ride\" of 'West End Girl'",
-      "url": "https://www.nme.com/news/music/lily-allen-admits-she-has-no-desire-to-be-bigger-as-she-reflects-on-wild-ride-of-west-end-girl-3979499",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+      "title": "RRRomeo",
+      "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+      "source": "Pitchfork Album Reviews",
+      "topic": "music",
+      "publishedAt": "Tue, 22 Dec 2026 05:00:00 +0000",
+      "summary": "The Mexican singer's latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
+      "score": 2.1,
+      "tags": [
+        "music",
+        "reviews",
+        "rss",
+        "pitchfork"
+      ]
+    },
+    {
+      "id": "nme music news:https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
+      "title": "Jay-Z's daughter Rumi Carter narrates rapper's journey to Super Bowl Halftime Show in new trailer: \"He made every stop count\"",
+      "url": "https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Mon, 21 Dec 2026 14:18:12 +0000",
-      "summary": "The singer said using social media to promote her work made her \"feel like a drug dealer\", as she teased her \"next era\" The post Lily Allen admits she has no desire \"to be bigger\" as she reflects on \"wild ride\" of 'West End Girl' appeared first on NME .",
+      "publishedAt": "Tue, 22 Dec 2026 14:39:30 +0000",
+      "summary": "The short film was shot in the Brooklyn housing project where the rapper grew up The post Jay-Z's daughter Rumi Carter narrates rapper's journey to Super Bowl Halftime Show in new trailer: \"He made every stop count\" appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
@@ -227,22 +241,6 @@
         "news",
         "rss",
         "npr"
-      ]
-    },
-    {
-      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "title": "Snakes & Ladders",
-      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "source": "Pitchfork Best New Albums",
-      "topic": "music",
-      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
-      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
-      "score": 1.7,
-      "tags": [
-        "music",
-        "albums",
-        "rss",
-        "pitchfork"
       ]
     }
   ]
