@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-22",
-  "builtAt": "2026-12-22T19:17:25.887Z",
-  "lastAttemptedAt": "2026-12-22T19:17:25.359Z",
+  "digestId": "2026-12-23",
+  "builtAt": "2026-12-23T18:58:21.905Z",
+  "lastAttemptedAt": "2026-12-23T18:58:21.428Z",
   "isStale": false,
   "counts": {
     "rawItems": 103,
-    "dedupedItems": 103,
+    "dedupedItems": 102,
     "digestItems": 15
   },
   "topicCounts": {
@@ -17,6 +17,35 @@
   },
   "sourceFailures": [],
   "items": [
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "title": "Anthropic's Offer to Fund Biology Research",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-23T12:01:42Z",
+      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found...",
+      "score": 2.85,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33650",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Wed, 23 Dec 2026 08:24:03 GMT",
+      "summary": "Wireshark has a new feature: process metadata capture.",
+      "score": 2.45,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
     {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "title": "Meta Spies on Muse Conversations",
@@ -39,7 +68,7 @@
       "topic": "security",
       "publishedAt": "Tue, 22 Dec 2026 06:48:16 GMT",
       "summary": "Being based in Belgium, I'm directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more...",
-      "score": 2.55,
+      "score": 2.4,
       "tags": [
         "security",
         "rss",
@@ -62,42 +91,14 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "title": "AI Used to Recover Shredded Documents",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-18T12:02:07Z",
-      "summary": "This technology isn't new, but now it's commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that...",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "title": "New Cryptanalytic Results Against ECC",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-17T19:07:22Z",
-      "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek's comments : If this holds this is a huge result. The constant factor in Zhang's attack from yesterday was sqrt(12), and at that...",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "title": "Anthropic's AI agents lied and cheated more than company knew, independent evaluator says",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Tue, 22 Dec 2026 11:00:03 GMT",
-      "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row.",
-      "score": 2.35,
+      "publishedAt": "Wed, 23 Dec 2026 10:03:28 GMT",
+      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic's AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the...",
+      "score": 2.5500000000000003,
       "tags": [
         "tech",
         "rss",
@@ -105,19 +106,50 @@
       ]
     },
     {
-      "id": "hacker news:https://mistral.ai/news/mistral-discovery/",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "id": "hacker news:https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Tue, 22 Dec 2026 15:58:09 +0000",
+      "publishedAt": "Wed, 23 Dec 2026 17:46:50 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
+      "score": 2.5,
       "tags": [
         "tech",
         "community",
         "rss",
         "hacker-news"
+      ]
+    },
+    {
+      "id": "hacker news:https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Wed, 23 Dec 2026 18:20:05 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.5,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Wed, 23 Dec 2026 12:48:31 GMT",
+      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live - latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of...",
+      "score": 2.35,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
       ]
     },
     {
@@ -128,50 +160,21 @@
       "topic": "tech",
       "publishedAt": "Mon, 21 Dec 2026 22:46:57 GMT",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "score": 2.25,
+      "score": 2.1,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=rss&amp;at_campaign=rss",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Mon, 21 Dec 2026 20:46:23 GMT",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "score": 2.25,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-      "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Tue, 22 Dec 2026 08:35:26 GMT",
-      "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a 'threat actor' in 2023 How long can organisations keep your data, and should you be concerned? The UK's tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a \"high risk\" vulnerability in the system. Millions of...",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "openai news:https://openai.com/index/chatgpt-financial-services-updates",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "id": "openai news:https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI News",
       "topic": "ai",
-      "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "score": 2.62,
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI's newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "score": 2.5700000000000003,
       "tags": [
         "ai",
         "official",
@@ -203,7 +206,7 @@
       "topic": "music",
       "publishedAt": "Tue, 22 Dec 2026 05:00:00 +0000",
       "summary": "The Mexican singer's latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
-      "score": 2.1,
+      "score": 1.9500000000000002,
       "tags": [
         "music",
         "reviews",
@@ -212,13 +215,13 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
-      "title": "Jay-Z's daughter Rumi Carter narrates rapper's journey to Super Bowl Halftime Show in new trailer: \"He made every stop count\"",
-      "url": "https://www.nme.com/news/music/jay-z-daughter-rumi-carter-narrates-super-bowl-halftime-show-trailer-3979655",
+      "id": "nme music news:https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+      "title": "Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Shit Down' music video",
+      "url": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Tue, 22 Dec 2026 14:39:30 +0000",
-      "summary": "The short film was shot in the Brooklyn housing project where the rapper grew up The post Jay-Z's daughter Rumi Carter narrates rapper's journey to Super Bowl Halftime Show in new trailer: \"He made every stop count\" appeared first on NME .",
+      "publishedAt": "Wed, 23 Dec 2026 16:41:52 +0000",
+      "summary": "The pair return to Vice City The post Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Shit Down' music video appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
