@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-23",
-  "builtAt": "2026-12-23T18:58:21.905Z",
-  "lastAttemptedAt": "2026-12-23T18:58:21.428Z",
+  "digestId": "2026-12-24",
+  "builtAt": "2026-12-24T18:42:57.744Z",
+  "lastAttemptedAt": "2026-12-24T18:42:57.184Z",
   "isStale": false,
   "counts": {
     "rawItems": 103,
-    "dedupedItems": 102,
+    "dedupedItems": 101,
     "digestItems": 15
   },
   "topicCounts": {
@@ -18,43 +18,14 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "title": "Anthropic's Offer to Fund Biology Research",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "title": "Anthropic's 222 Cryptography Research Results",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-23T12:01:42Z",
-      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found...",
-      "score": 2.85,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33650",
-      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33650",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Wed, 23 Dec 2026 08:24:03 GMT",
-      "summary": "Wireshark has a new feature: process metadata capture.",
-      "score": 2.45,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-21T12:02:15Z",
-      "summary": "Of course Meta is spying on your conversations with its AI models-how could they resist? Now they've made it official, with something called \" interests \": We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta's other apps, including Instagram and Facebook. This will help personalize your experience and...",
-      "score": 2.6,
+      "publishedAt": "2026-12-24T12:07:47Z",
+      "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren't very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is...",
+      "score": 2.65,
       "tags": [
         "security",
         "feed"
@@ -76,6 +47,20 @@
       ]
     },
     {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "title": "Anthropic's Offer to Fund Biology Research",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-23T12:01:42Z",
+      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found...",
+      "score": 2.6,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
       "id": "sans isc:https://isc.sans.edu/diary/rss/33644",
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
       "url": "https://isc.sans.edu/diary/rss/33644",
@@ -83,11 +68,70 @@
       "topic": "security",
       "publishedAt": "Mon, 21 Dec 2026 12:07:47 GMT",
       "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-      "score": 2.4,
+      "score": 2.3,
       "tags": [
         "security",
         "rss",
         "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-21T12:02:15Z",
+      "summary": "Of course Meta is spying on your conversations with its AI models-how could they resist? Now they've made it official, with something called \" interests \": We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta's other apps, including Instagram and Facebook. This will help personalize your experience and...",
+      "score": 2.5,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "hacker news:https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Thu, 24 Dec 2026 11:33:09 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.5,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Thu, 24 Dec 2026 14:01:14 GMT",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living 'without inhibition' A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to \"large-scale and structural\" privacy breaches. Meta said it fundamentally...",
+      "score": 2.35,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=rss&amp;at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Wed, 23 Dec 2026 12:36:17 GMT",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "score": 2.1,
+      "tags": [
+        "tech",
+        "rss"
       ]
     },
     {
@@ -98,7 +142,7 @@
       "topic": "tech",
       "publishedAt": "Wed, 23 Dec 2026 10:03:28 GMT",
       "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic's AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the...",
-      "score": 2.5500000000000003,
+      "score": 2.3000000000000003,
       "tags": [
         "tech",
         "rss",
@@ -106,80 +150,19 @@
       ]
     },
     {
-      "id": "hacker news:https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "id": "hacker news:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Wed, 23 Dec 2026 17:46:50 +0000",
+      "publishedAt": "Wed, 23 Dec 2026 19:17:45 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.5,
+      "score": 2.2,
       "tags": [
         "tech",
         "community",
         "rss",
         "hacker-news"
-      ]
-    },
-    {
-      "id": "hacker news:https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Wed, 23 Dec 2026 18:20:05 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.5,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Wed, 23 Dec 2026 12:48:31 GMT",
-      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live - latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of...",
-      "score": 2.35,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=rss&amp;at_campaign=rss",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Mon, 21 Dec 2026 22:46:57 GMT",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "score": 2.1,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "openai news:https://openai.com/index/introducing-gpt-6-2-cyber",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI News",
-      "topic": "ai",
-      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI's newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "score": 2.5700000000000003,
-      "tags": [
-        "ai",
-        "official",
-        "openai",
-        "rss"
       ]
     },
     {
@@ -195,6 +178,22 @@
         "ai",
         "official",
         "google",
+        "rss"
+      ]
+    },
+    {
+      "id": "openai news:https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "topic": "ai",
+      "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "score": 2.37,
+      "tags": [
+        "ai",
+        "official",
+        "openai",
         "rss"
       ]
     },
@@ -215,13 +214,13 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
-      "title": "Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Shit Down' music video",
-      "url": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830",
+      "id": "nme music news:https://www.nme.com/news/music/tributes-paid-new-york-rapper-tragedy-khadafi-dies-aged-55-3979885",
+      "title": "Tributes paid as New York rapper Tragedy Khadafi dies aged 55: \"There is no one to take ya place\"",
+      "url": "https://www.nme.com/news/music/tributes-paid-new-york-rapper-tragedy-khadafi-dies-aged-55-3979885",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Wed, 23 Dec 2026 16:41:52 +0000",
-      "summary": "The pair return to Vice City The post Travis Scott teams up with 'GTA 6' Lucia actor for 'Burn This Shit Down' music video appeared first on NME .",
+      "publishedAt": "Thu, 24 Dec 2026 14:11:00 +0000",
+      "summary": "The former Juice Crew member helped pave the way for the likes of Nas, Mobb Deep and Capone-N-Noreaga The post Tributes paid as New York rapper Tragedy Khadafi dies aged 55: \"There is no one to take ya place\" appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
