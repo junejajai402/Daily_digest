@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-26",
-  "builtAt": "2026-12-26T17:39:26.822Z",
-  "lastAttemptedAt": "2026-12-26T17:39:26.317Z",
+  "digestId": "2026-12-27",
+  "builtAt": "2026-12-27T18:03:09.956Z",
+  "lastAttemptedAt": "2026-12-27T18:03:09.430Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
@@ -18,6 +18,21 @@
   "sourceFailures": [],
   "items": [
     {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33656",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Sun, 27 Dec 2026 09:37:43 GMT",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "title": "Anthropic's Offer to Fund Biology Research",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
@@ -25,6 +40,20 @@
       "topic": "security",
       "publishedAt": "2026-12-23T12:01:42Z",
       "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found...",
+      "score": 2.5,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-21T12:02:15Z",
+      "summary": "Of course Meta is spying on your conversations with its AI models-how could they resist? Now they've made it official, with something called \" interests \": We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta's other apps, including Instagram and Facebook. This will help personalize your experience and...",
       "score": 2.5,
       "tags": [
         "security",
@@ -47,35 +76,6 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-21T12:02:15Z",
-      "summary": "Of course Meta is spying on your conversations with its AI models-how could they resist? Now they've made it official, with something called \" interests \": We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta's other apps, including Instagram and Facebook. This will help personalize your experience and...",
-      "score": 2.5,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33644",
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33644",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Mon, 21 Dec 2026 12:07:47 GMT",
-      "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
       "title": "Anthropic's 222 Cryptography Research Results",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
@@ -83,21 +83,21 @@
       "topic": "security",
       "publishedAt": "2026-12-24T12:07:47Z",
       "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren't very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is...",
-      "score": 2.4,
+      "score": 2.3,
       "tags": [
         "security",
         "feed"
       ]
     },
     {
-      "id": "hacker news:https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "id": "hacker news:https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Nvidia's AI chips use 6-9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sat, 26 Dec 2026 16:19:19 +0000",
+      "publishedAt": "Sun, 27 Dec 2026 13:29:24 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.5,
+      "score": 2.3000000000000003,
       "tags": [
         "tech",
         "community",
@@ -106,34 +106,19 @@
       ]
     },
     {
-      "id": "hacker news:https://github.com/cybertofue/superintelligence-1",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "id": "hacker news:https://events.ccc.de/congress/2026/infos/startpage.html",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Sat, 26 Dec 2026 15:29:30 +0000",
+      "publishedAt": "Sun, 27 Dec 2026 15:05:27 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.5,
+      "score": 2.3000000000000003,
       "tags": [
         "tech",
         "community",
         "rss",
         "hacker-news"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Sat, 26 Dec 2026 11:00:22 GMT",
-      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino's...",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
       ]
     },
     {
@@ -144,25 +129,39 @@
       "topic": "tech",
       "publishedAt": "Thu, 24 Dec 2026 16:40:54 GMT",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "score": 2.1,
+      "score": 2,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Sat, 26 Dec 2026 13:00:23 GMT",
-      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence's capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers' completion of legal tasks by somewhere between 50% and 130%, raise productivity...",
-      "score": 2.1500000000000004,
+      "publishedAt": "Sat, 26 Dec 2026 11:00:22 GMT",
+      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino's...",
+      "score": 1.9000000000000001,
       "tags": [
         "tech",
         "rss",
         "guardian"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=rss&amp;at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Wed, 23 Dec 2026 12:36:17 GMT",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "score": 2,
+      "tags": [
+        "tech",
+        "rss"
       ]
     },
     {
@@ -198,35 +197,35 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/",
-      "title": "Harmacy (30th Anniversary Expanded Edition)",
-      "url": "https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/",
-      "source": "Pitchfork Album Reviews",
-      "topic": "music",
-      "publishedAt": "Sat, 26 Dec 2026 05:00:00 +0000",
-      "summary": "Conceived in hope of a mainstream breakthrough, the indie rock band's intimate and messy 1996 album gets the reissue treatment with a bonus disc of alternative takes and live recordings.",
-      "score": 1.9,
-      "tags": [
-        "music",
-        "reviews",
-        "rss",
-        "pitchfork"
-      ]
-    },
-    {
-      "id": "nme music news:https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
-      "title": "U2's Bono and The Edge release Christmas special featuring unseen Glen Hansard performances",
-      "url": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
+      "id": "nme music news:https://www.nme.com/news/music/lana-del-rey-new-song-teases-new-years-eve-announcement-3979933",
+      "title": "Lana Del Rey previews new song and teases New Year's Eve announcement: \"Can't wait to show you everything\"",
+      "url": "https://www.nme.com/news/music/lana-del-rey-new-song-teases-new-years-eve-announcement-3979933",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Fri, 25 Dec 2026 07:12:37 +0000",
-      "summary": "The film, which also features David Letterman and Imelda May, is raising funds for homelessness charity Dublin Simon Community The post U2's Bono and The Edge release Christmas special featuring unseen Glen Hansard performances appeared first on NME .",
-      "score": 1.88,
+      "publishedAt": "Sun, 27 Dec 2026 10:37:22 +0000",
+      "summary": "The singer recently confirmed that she had finished work on two new albums, including the long-awaited 'Stove' The post Lana Del Rey previews new song and teases New Year's Eve announcement: \"Can't wait to show you everything\" appeared first on NME .",
+      "score": 1.93,
       "tags": [
         "music",
         "news",
         "rss",
         "nme"
+      ]
+    },
+    {
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+      "title": "RRRomeo",
+      "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+      "source": "Pitchfork Album Reviews",
+      "topic": "music",
+      "publishedAt": "Tue, 22 Dec 2026 05:00:00 +0000",
+      "summary": "The Mexican singer's latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
+      "score": 1.85,
+      "tags": [
+        "music",
+        "reviews",
+        "rss",
+        "pitchfork"
       ]
     },
     {
@@ -237,7 +236,7 @@
       "topic": "music",
       "publishedAt": "Fri, 25 Dec 2026 21:00:00 +0000",
       "summary": "Go to: donate.npr.org to give to NPR plus.npr.org to join NPR+ for bonus episodes. Hee-haw! Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It's A Wonderful Life' with some very Planet Money commentary celebrating that this just might be the most economic holiday movie of all time. Get ready for: CPI...",
-      "score": 1.8699999999999999,
+      "score": 1.72,
       "tags": [
         "music",
         "news",
