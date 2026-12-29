@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-28",
-  "builtAt": "2026-12-28T22:25:07.495Z",
-  "lastAttemptedAt": "2026-12-28T22:25:06.780Z",
+  "digestId": "2026-12-29",
+  "builtAt": "2026-12-29T19:55:57.471Z",
+  "lastAttemptedAt": "2026-12-29T19:55:56.356Z",
   "isStale": false,
   "counts": {
     "rawItems": 104,
-    "dedupedItems": 103,
+    "dedupedItems": 104,
     "digestItems": 15
   },
   "topicCounts": {
@@ -17,6 +17,35 @@
   },
   "sourceFailures": [],
   "items": [
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "title": "On the AI Cryptography \"Crisis\"",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-29T12:04:53Z",
+      "summary": "I am not very worried about AIs \"breaking\" the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results...but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let's go back in time a bit. In 2012 a number of researchers independently...",
+      "score": 2.65,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33658",
+      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33658",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Tue, 29 Dec 2026 11:22:43 GMT",
+      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
+      "score": 2.45,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
     {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "title": "Anthropic's Offer to Fund Biology Research",
@@ -61,43 +90,14 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33648",
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Tue, 22 Dec 2026 06:48:16 GMT",
-      "summary": "Being based in Belgium, I'm directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more...",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "title": "Backdoor in Debian Linux",
-      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-28T12:04:38Z",
-      "summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This...",
-      "score": 2.45,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "hacker news:https://lwn.net/ml/all/ay2sbs7ha4yy04_x@devuan/",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "id": "hacker news:https://www.notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Mon, 28 Dec 2026 20:16:25 +0000",
+      "publishedAt": "Tue, 29 Dec 2026 11:37:46 +0000",
       "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
+      "score": 2.5,
       "tags": [
         "tech",
         "community",
@@ -106,14 +106,14 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Mon, 28 Dec 2026 14:35:19 GMT",
-      "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang,...",
-      "score": 2.1500000000000004,
+      "publishedAt": "Tue, 29 Dec 2026 17:50:11 GMT",
+      "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving 'employee credential', Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas...",
+      "score": 2.35,
       "tags": [
         "tech",
         "rss",
@@ -121,12 +121,12 @@
       ]
     },
     {
-      "id": "hacker news:https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "id": "hacker news:https://sbcl.org/news.html#2.7.0",
+      "title": "SBCL 2.7.0 Released",
+      "url": "https://sbcl.org/news.html#2.7.0",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Mon, 28 Dec 2026 19:39:32 +0000",
+      "publishedAt": "Tue, 29 Dec 2026 19:14:39 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -137,27 +137,27 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=rss&amp;at_campaign=rss",
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Mon, 28 Dec 2026 00:20:31 GMT",
-      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-      "score": 2.0500000000000003,
+      "publishedAt": "Thu, 24 Dec 2026 16:40:54 GMT",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "score": 2,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-      "title": "Labour's Darren Jones creates 'apocalypse app' to help people stockpile",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "title": "UK jobs being 'devoured' by AI, says boss of recruitment firm Reed",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Mon, 28 Dec 2026 13:41:11 GMT",
-      "summary": "Ex-minister says government's Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an \"apocalypse app\" that lists preparations people should make for emergencies, saying he was concerned about increasing cyber-attacks. Jones, who was chief secretary to the prime minister under...",
+      "publishedAt": "Tue, 29 Dec 2026 10:09:46 GMT",
+      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being \"devoured\" by artificial intelligence as the technology upends the labour market, the boss of Britain's biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a \"massive...",
       "score": 2.1500000000000004,
       "tags": [
         "tech",
@@ -166,14 +166,14 @@
       ]
     },
     {
-      "id": "google ai:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "id": "google ai:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "source": "Google AI",
       "topic": "ai",
-      "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "score": 2.43,
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "summary": "Here are Google's latest AI updates from December 2026",
+      "score": 2.58,
       "tags": [
         "ai",
         "official",
@@ -198,14 +198,14 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/watch-brandon-flowers-preview-unreleased-song-more-than-that-to-me-3979952",
-      "title": "Watch Brandon Flowers preview unreleased song 'More Than That To Me'",
-      "url": "https://www.nme.com/news/music/watch-brandon-flowers-preview-unreleased-song-more-than-that-to-me-3979952",
+      "id": "nme music news:https://www.nme.com/news/music/the-darkness-justin-hawkins-upcoming-solo-album-teenage-fanclub-art-project-3980006",
+      "title": "The Darkness' Justin Hawkins compares upcoming solo album to Teenage Fanclub: \"It's an art project\"",
+      "url": "https://www.nme.com/news/music/the-darkness-justin-hawkins-upcoming-solo-album-teenage-fanclub-art-project-3980006",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Mon, 28 Dec 2026 10:20:28 +0000",
-      "summary": "\"Here's a little glimpse of what's to come,\" said The Killers frontman, who has another solo album on the way The post Watch Brandon Flowers preview unreleased song 'More Than That To Me' appeared first on NME .",
-      "score": 2.03,
+      "publishedAt": "Tue, 29 Dec 2026 14:13:55 +0000",
+      "summary": "The frontman has confirmed that his first solo record, due for release in 2027, has been recorded and mastered The post The Darkness' Justin Hawkins compares upcoming solo album to Teenage Fanclub: \"It's an art project\" appeared first on NME .",
+      "score": 1.93,
       "tags": [
         "music",
         "news",
@@ -214,14 +214,14 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
-      "title": "RRRomeo",
-      "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/personal-trainer-human-assholes/",
+      "title": "Human Assholes",
+      "url": "https://pitchfork.com/reviews/personal-trainer-human-assholes/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Tue, 22 Dec 2026 05:00:00 +0000",
-      "summary": "The Mexican singer's latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
-      "score": 1.85,
+      "publishedAt": "Tue, 29 Dec 2026 05:00:00 +0000",
+      "summary": "The Amsterdam indie rockers' third album packs jittery energy and extra musical flair into Willem Smit's stories of everyman uncertainty and triumph.",
+      "score": 1.9,
       "tags": [
         "music",
         "reviews",
