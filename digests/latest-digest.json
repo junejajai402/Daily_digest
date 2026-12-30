@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-29",
-  "builtAt": "2026-12-29T19:55:57.471Z",
-  "lastAttemptedAt": "2026-12-29T19:55:56.356Z",
+  "digestId": "2026-12-30",
+  "builtAt": "2026-12-30T19:29:04.726Z",
+  "lastAttemptedAt": "2026-12-30T19:29:02.798Z",
   "isStale": false,
   "counts": {
-    "rawItems": 104,
+    "rawItems": 105,
     "dedupedItems": 104,
     "digestItems": 15
   },
@@ -18,28 +18,14 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "title": "On the AI Cryptography \"Crisis\"",
-      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-29T12:04:53Z",
-      "summary": "I am not very worried about AIs \"breaking\" the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results...but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let's go back in time a bit. In 2012 a number of researchers independently...",
-      "score": 2.65,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33658",
-      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33658",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33662",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "url": "https://isc.sans.edu/diary/rss/33662",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Tue, 29 Dec 2026 11:22:43 GMT",
-      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
-      "score": 2.45,
+      "publishedAt": "Wed, 30 Dec 2026 15:45:03 GMT",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a...",
+      "score": 2.65,
       "tags": [
         "security",
         "rss",
@@ -61,21 +47,6 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33656",
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "url": "https://isc.sans.edu/diary/rss/33656",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Sun, 27 Dec 2026 09:37:43 GMT",
-      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-      "score": 2.4,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "title": "Meta Spies on Muse Conversations",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
@@ -90,29 +61,42 @@
       ]
     },
     {
-      "id": "hacker news:https://www.notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Tue, 29 Dec 2026 11:37:46 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.5,
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33656",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Sun, 27 Dec 2026 09:37:43 GMT",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+      "score": 2.3,
       "tags": [
-        "tech",
-        "community",
+        "security",
         "rss",
-        "hacker-news"
+        "sans"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-      "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "title": "On the AI Cryptography \"Crisis\"",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-29T12:04:53Z",
+      "summary": "I am not very worried about AIs \"breaking\" the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results...but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let's go back in time a bit. In 2012 a number of researchers independently...",
+      "score": 2.4,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+      "title": "AI will bring 'magical' medical advances in 2027 but humans run risk of losing control, says expert",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Tue, 29 Dec 2026 17:50:11 GMT",
-      "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving 'employee credential', Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas...",
+      "publishedAt": "Wed, 30 Dec 2026 11:46:55 GMT",
+      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major 'loss of control' incident as advanced agents start operating from laptops Next year will bring \"magical\" AI-enabled leaps in biological research with a decade's worth of breakthroughs in a single year, but there will also be a \"serious loss of control incident\", one of the world's leading technologists has...",
       "score": 2.35,
       "tags": [
         "tech",
@@ -121,12 +105,12 @@
       ]
     },
     {
-      "id": "hacker news:https://sbcl.org/news.html#2.7.0",
-      "title": "SBCL 2.7.0 Released",
-      "url": "https://sbcl.org/news.html#2.7.0",
+      "id": "hacker news:https://ladybird.org/posts/windows-alpha/",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Tue, 29 Dec 2026 19:14:39 +0000",
+      "publishedAt": "Wed, 30 Dec 2026 16:50:14 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -137,28 +121,28 @@
       ]
     },
     {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=rss&amp;at_campaign=rss",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=rss&amp;at_campaign=rss",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Thu, 24 Dec 2026 16:40:54 GMT",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "score": 2,
+      "publishedAt": "Wed, 30 Dec 2026 18:02:06 GMT",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "score": 2.1500000000000004,
       "tags": [
         "tech",
         "rss"
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "title": "UK jobs being 'devoured' by AI, says boss of recruitment firm Reed",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "title": "AI agents could be tasked with running disinformation drives, experts warn",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Tue, 29 Dec 2026 10:09:46 GMT",
-      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being \"devoured\" by artificial intelligence as the technology upends the labour market, the boss of Britain's biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a \"massive...",
-      "score": 2.1500000000000004,
+      "publishedAt": "Wed, 30 Dec 2026 08:00:16 GMT",
+      "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How 'insidious' nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK's leading AI research institute, amid evidence...",
+      "score": 2.35,
       "tags": [
         "tech",
         "rss",
@@ -166,14 +150,30 @@
       ]
     },
     {
-      "id": "google ai:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "id": "hacker news:https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Wed, 30 Dec 2026 18:09:34 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "google ai:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI",
       "topic": "ai",
-      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "summary": "Here are Google's latest AI updates from December 2026",
-      "score": 2.58,
+      "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "score": 2.43,
       "tags": [
         "ai",
         "official",
@@ -198,13 +198,13 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/the-darkness-justin-hawkins-upcoming-solo-album-teenage-fanclub-art-project-3980006",
-      "title": "The Darkness' Justin Hawkins compares upcoming solo album to Teenage Fanclub: \"It's an art project\"",
-      "url": "https://www.nme.com/news/music/the-darkness-justin-hawkins-upcoming-solo-album-teenage-fanclub-art-project-3980006",
+      "id": "nme music news:https://www.nme.com/news/music/gta-6-dylan-rourke-names-fat-dogs-cancel-me-im-tired-album-of-year-3980050",
+      "title": "'GTA 6' star Dylan Rourke names Fat Dog's 'Cancel Me (I'm Tired)' his album of the year",
+      "url": "https://www.nme.com/news/music/gta-6-dylan-rourke-names-fat-dogs-cancel-me-im-tired-album-of-year-3980050",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Tue, 29 Dec 2026 14:13:55 +0000",
-      "summary": "The frontman has confirmed that his first solo record, due for release in 2027, has been recorded and mastered The post The Darkness' Justin Hawkins compares upcoming solo album to Teenage Fanclub: \"It's an art project\" appeared first on NME .",
+      "publishedAt": "Wed, 30 Dec 2026 16:35:21 +0000",
+      "summary": "\"I fucking love these songs,\" said the actor behind the game's protagonist Jason Duval The post 'GTA 6' star Dylan Rourke names Fat Dog's 'Cancel Me (I'm Tired)' his album of the year appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
@@ -214,13 +214,13 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/personal-trainer-human-assholes/",
-      "title": "Human Assholes",
-      "url": "https://pitchfork.com/reviews/personal-trainer-human-assholes/",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/",
+      "title": "Year of the Rooster",
+      "url": "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Tue, 29 Dec 2026 05:00:00 +0000",
-      "summary": "The Amsterdam indie rockers' third album packs jittery energy and extra musical flair into Willem Smit's stories of everyman uncertainty and triumph.",
+      "publishedAt": "Wed, 30 Dec 2026 05:00:00 +0000",
+      "summary": "The final chapter of the Canadian punks' Zodiac series contains the most anthemic, feral, and downright beautiful music they've ever made-a fitting grand finale to the extravagant, ambitious project.",
       "score": 1.9,
       "tags": [
         "music",
@@ -230,19 +230,19 @@
       ]
     },
     {
-      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "title": "Snakes & Ladders",
-      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "source": "Pitchfork Best New Albums",
+      "id": "npr music news:https://www.npr.org/2026/12/30/nx-s1-6095514/dan-ariely-epstein-ken-jouppi-supreme-court-helium-shortage",
+      "title": "The Rest of the Story, 2026",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095514/dan-ariely-epstein-ken-jouppi-supreme-court-helium-shortage",
+      "source": "NPR Music News",
       "topic": "music",
-      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
-      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
-      "score": 1.7,
+      "publishedAt": "Wed, 30 Dec 2026 08:01:00 +0000",
+      "summary": "Here's the link to donate Out with the old, in with the new, right? Drop bad habits, make resolutions? Well, the thing about news stories is that they're a little harder to leave behind. They don't end when the credits roll. They keep going. That's why, at the end of each year, we check in with our stories from the previous year and beyond. We call this...",
+      "score": 1.77,
       "tags": [
         "music",
-        "albums",
+        "news",
         "rss",
-        "pitchfork"
+        "npr"
       ]
     }
   ]
