@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-30",
-  "builtAt": "2026-12-30T19:29:04.726Z",
-  "lastAttemptedAt": "2026-12-30T19:29:02.798Z",
+  "digestId": "2026-12-31",
+  "builtAt": "2026-12-31T15:35:59.861Z",
+  "lastAttemptedAt": "2026-12-31T15:35:59.339Z",
   "isStale": false,
   "counts": {
     "rawItems": 105,
@@ -18,13 +18,13 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33662",
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "url": "https://isc.sans.edu/diary/rss/33662",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33664",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "url": "https://isc.sans.edu/diary/rss/33664",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Wed, 30 Dec 2026 15:45:03 GMT",
-      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a...",
+      "publishedAt": "Thu, 31 Dec 2026 12:39:55 GMT",
+      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
       "score": 2.65,
       "tags": [
         "security",
@@ -47,6 +47,21 @@
       ]
     },
     {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33662",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "url": "https://isc.sans.edu/diary/rss/33662",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Wed, 30 Dec 2026 15:45:03 GMT",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a...",
+      "score": 2.55,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "title": "Meta Spies on Muse Conversations",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
@@ -58,21 +73,6 @@
       "tags": [
         "security",
         "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33656",
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "url": "https://isc.sans.edu/diary/rss/33656",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Sun, 27 Dec 2026 09:37:43 GMT",
-      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-      "score": 2.3,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
       ]
     },
     {
@@ -90,6 +90,67 @@
       ]
     },
     {
+      "id": "hacker news:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Thu, 31 Dec 2026 15:01:25 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "title": "Google treated consent as a 'speed bump' in the AI race - a $1bn miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Thu, 31 Dec 2026 12:00:49 GMT",
+      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users' consent At the close of 2024, Google executives were worried the company's AI assistant, Gemini, wasn't growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had - a captive audience of tens of millions of...",
+      "score": 2.1500000000000004,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "hacker news:https://lwn.net/articles/1117144/",
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Thu, 31 Dec 2026 14:58:42 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "topic": "tech",
+      "publishedAt": "Thu, 31 Dec 2026 01:52:39 GMT",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "score": 2.0500000000000003,
+      "tags": [
+        "tech",
+        "rss"
+      ]
+    },
+    {
       "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
       "title": "AI will bring 'magical' medical advances in 2027 but humans run risk of losing control, says expert",
       "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
@@ -97,72 +158,11 @@
       "topic": "tech",
       "publishedAt": "Wed, 30 Dec 2026 11:46:55 GMT",
       "summary": "Microsoft AI CEO Mustafa Suleyman predicts major 'loss of control' incident as advanced agents start operating from laptops Next year will bring \"magical\" AI-enabled leaps in biological research with a decade's worth of breakthroughs in a single year, but there will also be a \"serious loss of control incident\", one of the world's leading technologists has...",
-      "score": 2.35,
+      "score": 2.1,
       "tags": [
         "tech",
         "rss",
         "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://ladybird.org/posts/windows-alpha/",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Wed, 30 Dec 2026 16:50:14 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=rss&amp;at_campaign=rss",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "topic": "tech",
-      "publishedAt": "Wed, 30 Dec 2026 18:02:06 GMT",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "score": 2.1500000000000004,
-      "tags": [
-        "tech",
-        "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-      "title": "AI agents could be tasked with running disinformation drives, experts warn",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Wed, 30 Dec 2026 08:00:16 GMT",
-      "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How 'insidious' nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK's leading AI research institute, amid evidence...",
-      "score": 2.35,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
-      ]
-    },
-    {
-      "id": "hacker news:https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Wed, 30 Dec 2026 18:09:34 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
       ]
     },
     {
@@ -198,13 +198,13 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/gta-6-dylan-rourke-names-fat-dogs-cancel-me-im-tired-album-of-year-3980050",
-      "title": "'GTA 6' star Dylan Rourke names Fat Dog's 'Cancel Me (I'm Tired)' his album of the year",
-      "url": "https://www.nme.com/news/music/gta-6-dylan-rourke-names-fat-dogs-cancel-me-im-tired-album-of-year-3980050",
+      "id": "nme music news:https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
+      "title": "Journey's Neal Schon and Jonathan Cain reconcile after years of feuding",
+      "url": "https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Wed, 30 Dec 2026 16:35:21 +0000",
-      "summary": "\"I fucking love these songs,\" said the actor behind the game's protagonist Jason Duval The post 'GTA 6' star Dylan Rourke names Fat Dog's 'Cancel Me (I'm Tired)' his album of the year appeared first on NME .",
+      "publishedAt": "Thu, 31 Dec 2026 12:29:19 +0000",
+      "summary": "Cain has also abandoned his plans to retire from the band, crediting their fans with changing his mind The post Journey's Neal Schon and Jonathan Cain reconcile after years of feuding appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
@@ -214,14 +214,14 @@
       ]
     },
     {
-      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/",
-      "title": "Year of the Rooster",
-      "url": "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/",
+      "id": "pitchfork album reviews:https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+      "title": "RRRomeo",
+      "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
       "source": "Pitchfork Album Reviews",
       "topic": "music",
-      "publishedAt": "Wed, 30 Dec 2026 05:00:00 +0000",
-      "summary": "The final chapter of the Canadian punks' Zodiac series contains the most anthemic, feral, and downright beautiful music they've ever made-a fitting grand finale to the extravagant, ambitious project.",
-      "score": 1.9,
+      "publishedAt": "Tue, 22 Dec 2026 05:00:00 +0000",
+      "summary": "The Mexican singer's latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
+      "score": 1.85,
       "tags": [
         "music",
         "reviews",
@@ -230,19 +230,19 @@
       ]
     },
     {
-      "id": "npr music news:https://www.npr.org/2026/12/30/nx-s1-6095514/dan-ariely-epstein-ken-jouppi-supreme-court-helium-shortage",
-      "title": "The Rest of the Story, 2026",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6095514/dan-ariely-epstein-ken-jouppi-supreme-court-helium-shortage",
-      "source": "NPR Music News",
+      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "title": "Snakes & Ladders",
+      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
+      "source": "Pitchfork Best New Albums",
       "topic": "music",
-      "publishedAt": "Wed, 30 Dec 2026 08:01:00 +0000",
-      "summary": "Here's the link to donate Out with the old, in with the new, right? Drop bad habits, make resolutions? Well, the thing about news stories is that they're a little harder to leave behind. They don't end when the credits roll. They keep going. That's why, at the end of each year, we check in with our stories from the previous year and beyond. We call this...",
-      "score": 1.77,
+      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
+      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
+      "score": 1.7,
       "tags": [
         "music",
-        "news",
+        "albums",
         "rss",
-        "npr"
+        "pitchfork"
       ]
     }
   ]
