@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "digestId": "2026-12-31",
-  "builtAt": "2026-12-31T15:35:59.861Z",
-  "lastAttemptedAt": "2026-12-31T15:35:59.339Z",
+  "digestId": "2027-01-01",
+  "builtAt": "2027-01-01T19:49:55.253Z",
+  "lastAttemptedAt": "2027-01-01T19:49:54.688Z",
   "isStale": false,
   "counts": {
-    "rawItems": 105,
-    "dedupedItems": 104,
+    "rawItems": 106,
+    "dedupedItems": 106,
     "digestItems": 15
   },
   "topicCounts": {
@@ -17,21 +17,6 @@
   },
   "sourceFailures": [],
   "items": [
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33664",
-      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
-      "url": "https://isc.sans.edu/diary/rss/33664",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Thu, 31 Dec 2026 12:39:55 GMT",
-      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
-      "score": 2.65,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
     {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
       "title": "Anthropic's Offer to Fund Biology Research",
@@ -47,14 +32,14 @@
       ]
     },
     {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33662",
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "url": "https://isc.sans.edu/diary/rss/33662",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33666",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
       "source": "SANS ISC",
       "topic": "security",
-      "publishedAt": "Wed, 30 Dec 2026 15:45:03 GMT",
-      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a...",
-      "score": 2.55,
+      "publishedAt": "Fri, 01 Jan 2027 13:20:57 GMT",
+      "summary": "Security write-up worth reviewing in the full digest.",
+      "score": 2.45,
       "tags": [
         "security",
         "rss",
@@ -76,13 +61,28 @@
       ]
     },
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "title": "On the AI Cryptography \"Crisis\"",
-      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33664",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Thu, 31 Dec 2026 12:39:55 GMT",
+      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+      "score": 2.4,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+      "title": "Dutch Court Bans Meta Smart Glasses",
+      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-29T12:04:53Z",
-      "summary": "I am not very worried about AIs \"breaking\" the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results...but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let's go back in time a bit. In 2012 a number of researchers independently...",
+      "publishedAt": "2026-12-31T17:03:09Z",
+      "summary": "A Dutch court banned Meta's smart glasses in Netherlands on privacy grounds.",
       "score": 2.4,
       "tags": [
         "security",
@@ -90,12 +90,27 @@
       ]
     },
     {
-      "id": "hacker news:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "id": "the guardian tech:https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "source": "The Guardian Tech",
+      "topic": "tech",
+      "publishedAt": "Fri, 01 Jan 2027 14:11:33 GMT",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law...",
+      "score": 2.35,
+      "tags": [
+        "tech",
+        "rss",
+        "guardian"
+      ]
+    },
+    {
+      "id": "hacker news:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Thu, 31 Dec 2026 15:01:25 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 12:46:10 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -106,13 +121,29 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "title": "Google treated consent as a 'speed bump' in the AI race - a $1bn miscalculation",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "id": "hacker news:https://standardebooks.org/blog/public-domain-day-2027",
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Fri, 01 Jan 2027 15:09:29 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+      "title": "Black Box: The Chatbots | The Line | Episode 5",
+      "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Thu, 31 Dec 2026 12:00:49 GMT",
-      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users' consent At the close of 2024, Google executives were worried the company's AI assistant, Gemini, wasn't growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had - a captive audience of tens of millions of...",
+      "publishedAt": "Fri, 01 Jan 2027 14:00:22 GMT",
+      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line?",
       "score": 2.1500000000000004,
       "tags": [
         "tech",
@@ -121,48 +152,17 @@
       ]
     },
     {
-      "id": "hacker news:https://lwn.net/articles/1117144/",
-      "title": "Niri 26.12 Released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Thu, 31 Dec 2026 14:58:42 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=rss&amp;at_campaign=rss",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "id": "bbc technology:https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=rss&amp;at_campaign=rss",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "topic": "tech",
-      "publishedAt": "Thu, 31 Dec 2026 01:52:39 GMT",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "score": 2.0500000000000003,
+      "publishedAt": "Thu, 31 Dec 2026 07:20:23 GMT",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "score": 1.9000000000000001,
       "tags": [
         "tech",
         "rss"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-      "title": "AI will bring 'magical' medical advances in 2027 but humans run risk of losing control, says expert",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-      "source": "The Guardian Tech",
-      "topic": "tech",
-      "publishedAt": "Wed, 30 Dec 2026 11:46:55 GMT",
-      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major 'loss of control' incident as advanced agents start operating from laptops Next year will bring \"magical\" AI-enabled leaps in biological research with a decade's worth of breakthroughs in a single year, but there will also be a \"serious loss of control incident\", one of the world's leading technologists has...",
-      "score": 2.1,
-      "tags": [
-        "tech",
-        "rss",
-        "guardian"
       ]
     },
     {
@@ -198,13 +198,13 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
-      "title": "Journey's Neal Schon and Jonathan Cain reconcile after years of feuding",
-      "url": "https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
+      "id": "nme music news:https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+      "title": "Lana Del Rey announces two new albums 'Stove' and 'You've Got A Friend'",
+      "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Thu, 31 Dec 2026 12:29:19 +0000",
-      "summary": "Cain has also abandoned his plans to retire from the band, crediting their fans with changing his mind The post Journey's Neal Schon and Jonathan Cain reconcile after years of feuding appeared first on NME .",
+      "publishedAt": "Fri, 01 Jan 2027 09:48:55 +0000",
+      "summary": "Both records will arrive on the same day in April, bringing an end to her four-year wait between albums The post Lana Del Rey announces two new albums 'Stove' and 'You've Got A Friend' appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
