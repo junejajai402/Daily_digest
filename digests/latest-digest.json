@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "digestId": "2027-01-01",
-  "builtAt": "2027-01-01T19:49:55.253Z",
-  "lastAttemptedAt": "2027-01-01T19:49:54.688Z",
+  "digestId": "2027-01-02",
+  "builtAt": "2027-01-02T18:21:24.776Z",
+  "lastAttemptedAt": "2027-01-02T18:21:24.287Z",
   "isStale": false,
   "counts": {
     "rawItems": 106,
@@ -18,43 +18,14 @@
   "sourceFailures": [],
   "items": [
     {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "title": "Anthropic's Offer to Fund Biology Research",
-      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+      "title": "I Was on Lex Fridman's Podcast",
+      "url": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
       "source": "Schneier on Security",
       "topic": "security",
-      "publishedAt": "2026-12-23T12:01:42Z",
-      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found...",
-      "score": 2.5,
-      "tags": [
-        "security",
-        "feed"
-      ]
-    },
-    {
-      "id": "sans isc:https://isc.sans.edu/diary/rss/33666",
-      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
-      "url": "https://isc.sans.edu/diary/rss/33666",
-      "source": "SANS ISC",
-      "topic": "security",
-      "publishedAt": "Fri, 01 Jan 2027 13:20:57 GMT",
-      "summary": "Security write-up worth reviewing in the full digest.",
-      "score": 2.45,
-      "tags": [
-        "security",
-        "rss",
-        "sans"
-      ]
-    },
-    {
-      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "source": "Schneier on Security",
-      "topic": "security",
-      "publishedAt": "2026-12-21T12:02:15Z",
-      "summary": "Of course Meta is spying on your conversations with its AI models-how could they resist? Now they've made it official, with something called \" interests \": We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta's other apps, including Instagram and Facebook. This will help personalize your experience and...",
-      "score": 2.5,
+      "publishedAt": "2027-01-02T15:56:14Z",
+      "summary": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It's been published (transcript here ). We talked about cryptography, AI, hacking...many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long, but the time flew by and it was all interesting. And so much left unsaid....",
+      "score": 2.65,
       "tags": [
         "security",
         "feed"
@@ -76,6 +47,35 @@
       ]
     },
     {
+      "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "title": "Anthropic's Offer to Fund Biology Research",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "source": "Schneier on Security",
+      "topic": "security",
+      "publishedAt": "2026-12-23T12:01:42Z",
+      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found...",
+      "score": 2.5,
+      "tags": [
+        "security",
+        "feed"
+      ]
+    },
+    {
+      "id": "sans isc:https://isc.sans.edu/diary/rss/33662",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "url": "https://isc.sans.edu/diary/rss/33662",
+      "source": "SANS ISC",
+      "topic": "security",
+      "publishedAt": "Wed, 30 Dec 2026 15:45:03 GMT",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a...",
+      "score": 2.3,
+      "tags": [
+        "security",
+        "rss",
+        "sans"
+      ]
+    },
+    {
       "id": "schneier on security:https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
       "title": "Dutch Court Bans Meta Smart Glasses",
       "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
@@ -90,14 +90,30 @@
       ]
     },
     {
-      "id": "the guardian tech:https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "id": "hacker news:https://www.polygon.com/public-domain-list-2027/",
+      "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+      "url": "https://www.polygon.com/public-domain-list-2027/",
+      "source": "Hacker News",
+      "topic": "tech",
+      "publishedAt": "Sat, 02 Jan 2027 17:01:50 +0000",
+      "summary": "Tech story worth opening for more context.",
+      "score": 2.3000000000000003,
+      "tags": [
+        "tech",
+        "community",
+        "rss",
+        "hacker-news"
+      ]
+    },
+    {
+      "id": "the guardian tech:https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "title": "AI mob bosses and the first kill by a robot: 2027's most troubling tech predictions",
+      "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 01 Jan 2027 14:11:33 GMT",
-      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law...",
-      "score": 2.35,
+      "publishedAt": "Sat, 02 Jan 2027 06:00:43 GMT",
+      "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year - but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill by a humanoid robot; and a US president impervious to the...",
+      "score": 2.25,
       "tags": [
         "tech",
         "rss",
@@ -105,12 +121,12 @@
       ]
     },
     {
-      "id": "hacker news:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "id": "hacker news:https://www.comaps.app/news/2026-12-27/release-2026.12.27-release-notes/",
+      "title": "CoMaps release 2026.12.27 - Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
       "source": "Hacker News",
       "topic": "tech",
-      "publishedAt": "Fri, 01 Jan 2027 12:46:10 +0000",
+      "publishedAt": "Sat, 02 Jan 2027 13:29:44 +0000",
       "summary": "Tech story worth opening for more context.",
       "score": 2.3000000000000003,
       "tags": [
@@ -121,29 +137,13 @@
       ]
     },
     {
-      "id": "hacker news:https://standardebooks.org/blog/public-domain-day-2027",
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "source": "Hacker News",
-      "topic": "tech",
-      "publishedAt": "Fri, 01 Jan 2027 15:09:29 +0000",
-      "summary": "Tech story worth opening for more context.",
-      "score": 2.3000000000000003,
-      "tags": [
-        "tech",
-        "community",
-        "rss",
-        "hacker-news"
-      ]
-    },
-    {
-      "id": "the guardian tech:https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
-      "title": "Black Box: The Chatbots | The Line | Episode 5",
-      "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+      "id": "the guardian tech:https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+      "title": "The human touch: AI backlash fuels trend for hand-crafted 'love-worn' look",
+      "url": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
       "source": "The Guardian Tech",
       "topic": "tech",
-      "publishedAt": "Fri, 01 Jan 2027 14:00:22 GMT",
-      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line?",
+      "publishedAt": "Sat, 02 Jan 2027 13:00:49 GMT",
+      "summary": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them. For 2027, clothes that look lived in rather than pristine are gearing up to be one of fashion's biggest trends. From...",
       "score": 2.1500000000000004,
       "tags": [
         "tech",
@@ -198,13 +198,29 @@
       ]
     },
     {
-      "id": "nme music news:https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
-      "title": "Lana Del Rey announces two new albums 'Stove' and 'You've Got A Friend'",
-      "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+      "id": "npr music news:https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search",
+      "title": "AI is killing the web. What's coming next?",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search",
+      "source": "NPR Music News",
+      "topic": "music",
+      "publishedAt": "Fri, 01 Jan 2027 22:00:00 +0000",
+      "summary": "The web as we know it is facing an existential threat. We talk to three businesses on the frontlines: Reddit, Shopify, and our very own NPR. A lot of people aren't clicking through to websites anymore. They just read the AI summaries. That's killing the business models for many companies. On top of that, companies are trying to figure out how to protect...",
+      "score": 2.07,
+      "tags": [
+        "music",
+        "news",
+        "rss",
+        "npr"
+      ]
+    },
+    {
+      "id": "nme music news:https://www.nme.com/news/music/chappell-roan-says-second-album-is-80-per-cent-written-im-happy-again-3980134",
+      "title": "Chappell Roan says second album is \"80 per cent written\": \"I'm happy again\"",
+      "url": "https://www.nme.com/news/music/chappell-roan-says-second-album-is-80-per-cent-written-im-happy-again-3980134",
       "source": "NME Music News",
       "topic": "music",
-      "publishedAt": "Fri, 01 Jan 2027 09:48:55 +0000",
-      "summary": "Both records will arrive on the same day in April, bringing an end to her four-year wait between albums The post Lana Del Rey announces two new albums 'Stove' and 'You've Got A Friend' appeared first on NME .",
+      "publishedAt": "Sat, 02 Jan 2027 09:23:40 +0000",
+      "summary": "The singer reflected on what she described as \"maybe the worst year of my life\" in a New Year's Eve letter to fans The post Chappell Roan says second album is \"80 per cent written\": \"I'm happy again\" appeared first on NME .",
       "score": 1.93,
       "tags": [
         "music",
@@ -225,22 +241,6 @@
       "tags": [
         "music",
         "reviews",
-        "rss",
-        "pitchfork"
-      ]
-    },
-    {
-      "id": "pitchfork best new albums:https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "title": "Snakes & Ladders",
-      "url": "https://pitchfork.com/reviews/albums/armand-hammer-snakes-and-ladders/",
-      "source": "Pitchfork Best New Albums",
-      "topic": "music",
-      "publishedAt": "Fri, 13 Nov 2026 05:03:00 +0000",
-      "summary": "It's a marathon and the New York duo keeps the faith, delivering another lyrical masterclass over engrossing beats from the indie rap all-stars whose work they've cultivated.",
-      "score": 1.7,
-      "tags": [
-        "music",
-        "albums",
         "rss",
         "pitchfork"
       ]
